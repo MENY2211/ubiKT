@@ -18,7 +18,7 @@ S3, Glue, Step Functions, Lambda, Athena, Bedrock, API Gateway, DynamoDB,
 Location Service, Amplify, IAM, CloudWatch, Budgets, EventBridge Scheduler.
 
 ## Datos publicos
-- DENUE 05/2026 (INEGI)
+- DENUE 11/2026 (INEGI)
 - Censo de Poblacion y Vivienda 2020, resultados por AGEB (INEGI)
 - Encuesta Intercensal 2025 (INEGI)
 - Marco Geoestadistico (INEGI)
