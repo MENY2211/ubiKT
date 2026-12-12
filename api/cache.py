@@ -1,0 +1,1 @@
+"""M5 - Cache en DynamoDB por (giro, municipio)."""

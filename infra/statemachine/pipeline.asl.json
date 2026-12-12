@@ -1,0 +1,7 @@
+{
+  "Comment": "UbiKT: ingesta -> ETL -> catalogo",
+  "StartAt": "Pendiente",
+  "States": {
+    "Pendiente": { "Type": "Pass", "End": true }
+  }
+}

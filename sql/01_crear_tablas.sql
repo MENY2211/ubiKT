@@ -1,0 +1,1 @@
+-- Tablas externas de Athena sobre s3://<bucket>/clean/

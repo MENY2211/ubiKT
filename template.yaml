@@ -1,0 +1,11 @@
+# AWS SAM: Lambdas, API Gateway y DynamoDB de UbiKT
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: UbiKT - backend
+
+# TODO: definir aqui
+#   - IngestaFunction (ingesta/handler.py)
+#   - ApiFunction (api/handler.py) + evento GET /oportunidad
+#   - CacheTable (DynamoDB)
+#   - Pipeline (Step Functions, infra/statemachine/pipeline.asl.json)
+Resources: {}

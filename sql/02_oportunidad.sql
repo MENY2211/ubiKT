@@ -1,0 +1,1 @@
+-- Puntuacion de oportunidad por hexagono para un codigo SCIAN

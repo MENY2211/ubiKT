@@ -1,0 +1,6 @@
+# Guion del video (maximo 5 minutos)
+1. Problema (30 s)
+2. Solucion y demo (2 min)
+3. Arquitectura y servicios de AWS (1 min 30 s)
+4. Limitaciones y siguientes pasos (30 s)
+5. Cierre (30 s)

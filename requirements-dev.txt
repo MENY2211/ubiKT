@@ -1,0 +1,10 @@
+pandas
+geopandas
+h3
+pyarrow
+boto3
+requests
+jupyter
+pytest
+ruff
+python-dotenv
