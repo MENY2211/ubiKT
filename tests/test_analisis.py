@@ -49,3 +49,15 @@ def test_sinonimos_y_acentos():
     assert asistente.buscar_candidatos("quiero abrir un gym", CATALOGO)[0]["codigo_act"] == "713943"
     assert asistente.buscar_candidatos("cafe", CATALOGO)[0]["codigo_act"] == "722515"
     assert asistente.buscar_candidatos("xyzqq", CATALOGO) == []
+
+
+import zona  # noqa: E402
+
+CUADRO = [[[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]], [[4, 4], [6, 4], [6, 6], [4, 6], [4, 4]]]]
+
+
+def test_punto_en_poligono_con_hueco():
+    assert zona.dentro(1, 1, CUADRO)
+    assert not zona.dentro(5, 5, CUADRO)      # dentro del hueco
+    assert not zona.dentro(11, 1, CUADRO)
+    assert zona.caja(CUADRO) == (0, 0, 10, 10)

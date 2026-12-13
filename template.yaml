@@ -76,6 +76,9 @@ Resources:
               Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
               Resource: "*"
             - Effect: Allow
+              Action: [geo-routes:CalculateIsolines]
+              Resource: "*"
+            - Effect: Allow
               Action: [aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe]
               Resource: "*"
       Events:
@@ -85,6 +88,9 @@ Resources:
         Giros:
           Type: HttpApi
           Properties: {ApiId: !Ref Api, Path: /giros, Method: GET}
+        Zona:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: /zona, Method: GET}
         Salud:
           Type: HttpApi
           Properties: {ApiId: !Ref Api, Path: /salud, Method: GET}

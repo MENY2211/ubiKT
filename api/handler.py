@@ -4,6 +4,9 @@ Rutas:
   GET /oportunidad?giro=papeleria     -> mapa de oportunidad para un giro escrito libremente
   GET /oportunidad?codigo=465311      -> lo mismo con un codigo SCIAN exacto
   GET /giros?q=cafe                   -> sugerencias de giros (para autocompletar)
+  GET /zona?lat=17.99&lng=-92.93&codigo=465311&minutos=10
+                                      -> area a N minutos caminando (Amazon Location Service)
+                                         y competidores dentro de ella
   GET /salud                          -> comprobacion rapida
 """
 
@@ -12,6 +15,7 @@ import json
 import analisis
 import asistente
 import cache
+import zona
 
 CIUDAD = "Villahermosa, Tabasco"
 _catalogo = None
@@ -102,6 +106,24 @@ def oportunidad(texto: str, codigo: str) -> dict:
     })
 
 
+def zona_caminable(params: dict) -> dict:
+    try:
+        lat, lng = float(params["lat"]), float(params["lng"])
+    except (KeyError, ValueError):
+        return responder(400, {"error": "Faltan 'lat' y 'lng' numericos."})
+    if not (17.85 <= lat <= 18.15 and -93.10 <= lng <= -92.75):
+        return responder(400, {"error": "El punto esta fuera de Villahermosa."})
+    codigo = (params.get("codigo") or "").strip()
+    minutos = min(max(int(float(params.get("minutos") or 10)), 1), 20)
+
+    clave = f"zona#{codigo}#{lat:.4f}#{lng:.4f}#{minutos}"
+    resultado = cache.leer(clave)
+    if resultado is None:
+        resultado = zona.analizar_zona(lat, lng, codigo, minutos)
+        cache.guardar(clave, resultado)
+    return responder(200, {"lat": lat, "lng": lng, "codigo_act": codigo, "minutos": minutos, **resultado})
+
+
 def lambda_handler(event, context):
     ruta = event.get("rawPath", "/")
     params = event.get("queryStringParameters") or {}
@@ -112,6 +134,8 @@ def lambda_handler(event, context):
             q = (params.get("q") or "").strip()
             sugerencias = asistente.buscar_candidatos(q, catalogo(), n=8) if q else []
             return responder(200, {"giros": sugerencias})
+        if ruta.endswith("/zona"):
+            return zona_caminable(params)
         if ruta.endswith("/oportunidad"):
             texto = (params.get("giro") or "").strip()[:100]
             codigo = (params.get("codigo") or "").strip()
