@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { cellToLatLng } from "h3-js";
 import { MapPinned, AlertCircle } from "lucide-react";
 import Mapa from "./components/Mapa";
@@ -6,6 +6,7 @@ import Buscador from "./components/Buscador";
 import Resultados from "./components/Resultados";
 import DetalleZona from "./components/DetalleZona";
 import Leyenda from "./components/Leyenda";
+import Bienvenida from "./components/Bienvenida";
 import { buscarOportunidad, buscarZona } from "./api";
 import "./App.css";
 
@@ -18,10 +19,22 @@ export default function App() {
   const [error, setError] = useState("");
   const peticion = useRef(0);
 
+  // Enlaces para compartir: ?giro=cafeteria o ?codigo=722515 abren directo ese resultado
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const giro = q.get("giro"), codigo = q.get("codigo");
+    if (codigo) buscar({ codigo });
+    else if (giro) buscar({ giro });
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
   async function buscar(params) {
     setCargando(true); setError(""); setZona(null); setSeleccion(null);
     try {
-      setDatos(await buscarOportunidad(params));
+      const j = await buscarOportunidad(params);
+      setDatos(j);
+      const url = new URL(window.location.href);
+      url.search = new URLSearchParams(params.codigo ? { codigo: params.codigo } : { giro: params.giro }).toString();
+      window.history.replaceState(null, "", url);
     } catch (e) {
       setError(e.message);
       setDatos(null);
@@ -67,9 +80,11 @@ export default function App() {
           </div>
         </header>
 
-        <Buscador cargando={cargando} onBuscar={buscar} />
+        <Buscador cargando={cargando} onBuscar={buscar} inicial={datos?.giro?.texto} />
 
         {error && <p className="error" role="alert"><AlertCircle size={16} /> {error}</p>}
+
+        {!datos && !cargando && !error && <Bienvenida onEjemplo={() => buscar({ giro: "cafetería" })} />}
 
         {datos && (
           <>

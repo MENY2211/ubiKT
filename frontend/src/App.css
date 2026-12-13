@@ -80,6 +80,20 @@ label { display: block; font-weight: 600; margin-bottom: 6px; color: var(--tinta
 .competidor i { width: 10px; height: 10px; border-radius: 50%; background: #1f2937; }
 .fuente { margin-top: 14px; font-size: 11px; line-height: 1.4; color: #9ca3af; }
 
+/* Bienvenida */
+.bienvenida { margin-top: 18px; padding: 14px; border: 1px solid var(--linea); border-radius: 12px; background: var(--superficie); }
+.promesa { font-size: 15px; line-height: 1.5; color: var(--tinta); }
+.bienvenida ol { margin: 12px 0 14px; padding: 0; list-style: none; display: grid; gap: 8px; }
+.bienvenida li { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; line-height: 1.4; }
+.bienvenida li svg { flex: none; margin-top: 1px; color: var(--acento); }
+.primario.ancho { width: 100%; }
+.bienvenida .nota { margin-top: 10px; font-size: 12px; color: var(--suave); text-align: center; }
+
+/* Compartir */
+.titulo-resultados { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.compartir { flex: none; display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border: 1px solid #d1d5db; border-radius: 999px; background: var(--superficie); color: var(--texto); font-size: 12px; }
+.compartir:hover { border-color: var(--acento); color: var(--acento); }
+
 /* Desiertos comerciales */
 .desiertos { margin-top: 14px; padding: 10px 12px; border: 1px solid #fcd34d; border-radius: 10px; background: #fffbeb; font-size: 13px; }
 .desiertos h3 { display: flex; align-items: center; gap: 6px; margin: 0 0 6px; color: #b45309; }

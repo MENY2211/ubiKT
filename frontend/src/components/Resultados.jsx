@@ -1,11 +1,30 @@
-import { Store, Users, Map as MapaIcono, ChevronRight, CornerDownRight, Sparkles } from "lucide-react";
+import { useState } from "react";
+import { Store, Users, Map as MapaIcono, ChevronRight, CornerDownRight, Sparkles, Link2, Check } from "lucide-react";
 import { fmt } from "../utils";
 
 export default function Resultados({ datos, seleccion, onBuscar, onElegir }) {
   const { giro, resumen, alternativas, top5, desiertos = [] } = datos;
+  const [copiado, setCopiado] = useState(false);
+
+  async function copiarEnlace() {
+    const url = `${window.location.origin}${window.location.pathname}?codigo=${giro.codigo_act}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopiado(true);
+      setTimeout(() => setCopiado(false), 2000);
+    } catch {
+      window.prompt("Copia este enlace:", url);
+    }
+  }
+
   return (
     <section className="resultados">
-      <h2>{giro.nombre_act}</h2>
+      <div className="titulo-resultados">
+        <h2>{giro.nombre_act}</h2>
+        <button className="compartir" onClick={copiarEnlace} aria-label="Copiar enlace a este resultado">
+          {copiado ? <><Check size={14} aria-hidden="true" /> Copiado</> : <><Link2 size={14} aria-hidden="true" /> Compartir</>}
+        </button>
+      </div>
       <div className="cifras">
         <span><Store size={15} aria-hidden="true" /> {fmt(resumen.total_competidores)} negocios del giro</span>
         <span><MapaIcono size={15} aria-hidden="true" /> {resumen.zonas} zonas analizadas</span>

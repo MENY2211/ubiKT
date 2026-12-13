@@ -4,8 +4,13 @@ import { sugerirGiros } from "../api";
 
 const EJEMPLOS = ["papelería", "cafetería", "gimnasio", "farmacia", "taquería"];
 
-export default function Buscador({ cargando, onBuscar }) {
+export default function Buscador({ cargando, onBuscar, inicial }) {
   const [texto, setTexto] = useState("");
+
+  // Si el resultado llega desde un enlace compartido, mostrar el giro en el campo
+  useEffect(() => {
+    if (inicial) setTexto((t) => t || inicial);
+  }, [inicial]);
   const [sugerencias, setSugerencias] = useState([]);
   const [abierto, setAbierto] = useState(false);
   const caja = useRef(null);
