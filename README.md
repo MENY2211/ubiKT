@@ -179,10 +179,11 @@ Para activar la IA: `sam deploy --parameter-overrides BucketDatos=<tu-bucket> Be
 
 ## Equipo
 
-| Integrante | Rol |
-|---|---|
-| **perezancerof** | Datos, ETL, backend e infraestructura en AWS |
-| **angelaledev** | Frontend, diseño de la interfaz y video |
+| Integrante | GitHub | Rol |
+|---|---|---|
+| **perezancerof** | [MENY2211](https://github.com/MENY2211) | Datos, ETL, backend e infraestructura en AWS |
+| **angelaledev** | [AngelAleDev17](https://github.com/AngelAleDev17) | Frontend, diseño de la interfaz y video |
+
 
 Desarrollado con [Kiro](https://kiro.dev) durante el Hackathon AWS desde Cero de Código Facilito, del 11 al 14 de diciembre de 2026.
 
