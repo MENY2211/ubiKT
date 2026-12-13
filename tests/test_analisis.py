@@ -1,5 +1,51 @@
-from api.analisis import puntuacion
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "api"))
+
+import analisis  # noqa: E402
+import asistente  # noqa: E402
 
 
-def test_sin_competencia_es_mayor():
-    assert puntuacion(1000, 0) > puntuacion(1000, 5)
+def fila(h3, pob, comp, im="122.0"):
+    return {"h3": h3, "pob_2025": str(pob), "competidores": str(comp), "im_2020": im,
+            "lat": "18.0", "lng": "-92.9"}
+
+
+def test_sin_competencia_gana():
+    hexes = analisis.puntuar([fila("a", 1000, 5), fila("b", 1000, 0)])
+    assert hexes[0]["h3"] == "b"
+    assert hexes[0]["puntuacion"] == 1.0
+
+
+def test_menos_marginacion_suma():
+    hexes = analisis.puntuar([fila("pobre", 1000, 0, "116.0"), fila("media", 1000, 0, "125.0")])
+    assert hexes[0]["h3"] == "media"
+
+
+def test_grados_de_marginacion():
+    assert analisis.grado_marginacion(110) == "Muy alto"
+    assert analisis.grado_marginacion(125) == "Muy bajo"
+    assert analisis.grado_marginacion(None) is None
+
+
+def test_codigo_invalido():
+    try:
+        analisis.validar_codigo("12; DROP")
+        assert False
+    except ValueError:
+        pass
+
+
+CATALOGO = [
+    {"codigo_act": "465311", "nombre_act": "Comercio al por menor de artículos de papelería", "negocios": "343"},
+    {"codigo_act": "722515", "nombre_act": "Cafeterías, fuentes de sodas, neverías", "negocios": "342"},
+    {"codigo_act": "713943", "nombre_act": "Centros de acondicionamiento físico del sector privado", "negocios": "113"},
+]
+
+
+def test_sinonimos_y_acentos():
+    assert asistente.buscar_candidatos("Papelería", CATALOGO)[0]["codigo_act"] == "465311"
+    assert asistente.buscar_candidatos("quiero abrir un gym", CATALOGO)[0]["codigo_act"] == "713943"
+    assert asistente.buscar_candidatos("cafe", CATALOGO)[0]["codigo_act"] == "722515"
+    assert asistente.buscar_candidatos("xyzqq", CATALOGO) == []

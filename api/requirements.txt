@@ -1,1 +1,1 @@
-h3
+# Sin dependencias externas: boto3 ya viene incluido en el runtime de AWS Lambda.

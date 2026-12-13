@@ -1,11 +1,97 @@
-# AWS SAM: Lambdas, API Gateway y DynamoDB de UbiKT
+# AWS SAM: backend de UbiKT (API Gateway HTTP API + Lambda + DynamoDB)
+# Despliegue (desde la raiz del proyecto):
+#   sam deploy --guided            (la primera vez)
+#   sam deploy                     (las siguientes)
 AWSTemplateFormatVersion: "2010-09-09"
 Transform: AWS::Serverless-2016-10-31
-Description: UbiKT - backend
+Description: UbiKT - API de oportunidad de negocio en Villahermosa
 
-# TODO: definir aqui
-#   - IngestaFunction (ingesta/handler.py)
-#   - ApiFunction (api/handler.py) + evento GET /oportunidad
-#   - CacheTable (DynamoDB)
-#   - Pipeline (Step Functions, infra/statemachine/pipeline.asl.json)
-Resources: {}
+Parameters:
+  BucketDatos:
+    Type: String
+    Description: Bucket de S3 con los datos (raw/ y clean/), por ejemplo ubikt-datos-123456789012
+  AthenaDatabase:
+    Type: String
+    Default: ubikt
+  BedrockModelId:
+    Type: String
+    Default: ""
+    Description: ID del modelo o perfil de inferencia de Bedrock. Vacio = sin IA (usa el respaldo).
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Architectures: [arm64]
+    Timeout: 29
+    MemorySize: 512
+
+Resources:
+  CacheTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+      TimeToLiveSpecification:
+        AttributeName: ttl
+        Enabled: true
+
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: ["*"]
+        AllowMethods: [GET, OPTIONS]
+        AllowHeaders: ["*"]
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: api/
+      Handler: handler.lambda_handler
+      Description: UbiKT - giro a SCIAN, consulta en Athena, puntuacion y explicacion
+      Environment:
+        Variables:
+          ATHENA_DATABASE: !Ref AthenaDatabase
+          ATHENA_OUTPUT: !Sub "s3://${BucketDatos}/athena-results/"
+          ATHENA_WORKGROUP: primary
+          DYNAMO_TABLE: !Ref CacheTable
+          BEDROCK_MODEL_ID: !Ref BedrockModelId
+      Policies:
+        - AthenaQueryPolicy:
+            WorkGroupName: primary
+        - S3CrudPolicy:
+            BucketName: !Ref BucketDatos
+        - DynamoDBCrudPolicy:
+            TableName: !Ref CacheTable
+        - Statement:
+            - Effect: Allow
+              Action: [glue:GetDatabase, glue:GetDatabases, glue:GetTable, glue:GetTables, glue:GetPartitions]
+              Resource: "*"
+            - Effect: Allow
+              Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+              Resource: "*"
+            - Effect: Allow
+              Action: [aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe]
+              Resource: "*"
+      Events:
+        Oportunidad:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: /oportunidad, Method: GET}
+        Giros:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: /giros, Method: GET}
+        Salud:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: /salud, Method: GET}
+
+Outputs:
+  ApiUrl:
+    Description: URL base de la API (pasala al frontend)
+    Value: !Sub "https://${Api}.execute-api.${AWS::Region}.amazonaws.com"
+  CacheTableName:
+    Value: !Ref CacheTable
