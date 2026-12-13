@@ -1,0 +1,3271 @@
+{
+ "giro": {
+  "texto": "cafetería",
+  "codigo_act": "722515",
+  "nombre_act": "Cafeterías, fuentes de sodas, neverías, refresquerías y similares"
+ },
+ "ciudad": "Villahermosa, Tabasco",
+ "hexagonos": [
+  {
+   "h3": "886d20890dfffff",
+   "poblacion": 1020,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.112
+  },
+  {
+   "h3": "886d208921fffff",
+   "poblacion": 2396,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.263
+  },
+  {
+   "h3": "886d208923fffff",
+   "poblacion": 1878,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.206
+  },
+  {
+   "h3": "886d208925fffff",
+   "poblacion": 1676,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.184
+  },
+  {
+   "h3": "886d208927fffff",
+   "poblacion": 4880,
+   "competidores": 4,
+   "marginacion": "Medio",
+   "puntuacion": 0.107
+  },
+  {
+   "h3": "886d208929fffff",
+   "poblacion": 8477,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.93
+  },
+  {
+   "h3": "886d20892bfffff",
+   "poblacion": 1518,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.167
+  },
+  {
+   "h3": "886d20892dfffff",
+   "poblacion": 2751,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.075
+  },
+  {
+   "h3": "886d20893dfffff",
+   "poblacion": 43,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.005
+  },
+  {
+   "h3": "886d208961fffff",
+   "poblacion": 7297,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.16
+  },
+  {
+   "h3": "886d208963fffff",
+   "poblacion": 9117,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 1.0
+  },
+  {
+   "h3": "886d208965fffff",
+   "poblacion": 1641,
+   "competidores": 1,
+   "marginacion": "Alto",
+   "puntuacion": 0.09
+  },
+  {
+   "h3": "886d208967fffff",
+   "poblacion": 6989,
+   "competidores": 7,
+   "marginacion": "Bajo",
+   "puntuacion": 0.096
+  },
+  {
+   "h3": "886d208969fffff",
+   "poblacion": 2617,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.287
+  },
+  {
+   "h3": "886d20896bfffff",
+   "poblacion": 3188,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.35
+  },
+  {
+   "h3": "886d20896dfffff",
+   "poblacion": 1260,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.138
+  },
+  {
+   "h3": "886d20c409fffff",
+   "poblacion": 3680,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.081
+  },
+  {
+   "h3": "886d20c40bfffff",
+   "poblacion": 995,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.055
+  },
+  {
+   "h3": "886d20c40dfffff",
+   "poblacion": 2633,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.144
+  },
+  {
+   "h3": "886d20c411fffff",
+   "poblacion": 684,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.075
+  },
+  {
+   "h3": "886d20c413fffff",
+   "poblacion": 274,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.03
+  },
+  {
+   "h3": "886d20c415fffff",
+   "poblacion": 59,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.006
+  },
+  {
+   "h3": "886d20c419fffff",
+   "poblacion": 1381,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.05
+  },
+  {
+   "h3": "886d20c41bfffff",
+   "poblacion": 803,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.088
+  },
+  {
+   "h3": "886d20c41dfffff",
+   "poblacion": 821,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.09
+  },
+  {
+   "h3": "886d20c429fffff",
+   "poblacion": 893,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.098
+  },
+  {
+   "h3": "886d20c42dfffff",
+   "poblacion": 2804,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.308
+  },
+  {
+   "h3": "886d20c441fffff",
+   "poblacion": 2614,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.287
+  },
+  {
+   "h3": "886d20c443fffff",
+   "poblacion": 7340,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.134
+  },
+  {
+   "h3": "886d20c445fffff",
+   "poblacion": 797,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.087
+  },
+  {
+   "h3": "886d20c447fffff",
+   "poblacion": 4770,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.262
+  },
+  {
+   "h3": "886d20c449fffff",
+   "poblacion": 2799,
+   "competidores": 11,
+   "marginacion": "Medio",
+   "puntuacion": 0.026
+  },
+  {
+   "h3": "886d20c44bfffff",
+   "poblacion": 4437,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.122
+  },
+  {
+   "h3": "886d20c451fffff",
+   "poblacion": 8430,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.132
+  },
+  {
+   "h3": "886d20c453fffff",
+   "poblacion": 2976,
+   "competidores": 6,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.047
+  },
+  {
+   "h3": "886d20c455fffff",
+   "poblacion": 8894,
+   "competidores": 10,
+   "marginacion": "Bajo",
+   "puntuacion": 0.089
+  },
+  {
+   "h3": "886d20c457fffff",
+   "poblacion": 4552,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.499
+  },
+  {
+   "h3": "886d20c459fffff",
+   "poblacion": 5877,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.161
+  },
+  {
+   "h3": "886d20c45bfffff",
+   "poblacion": 2442,
+   "competidores": 17,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.015
+  },
+  {
+   "h3": "886d20c45dfffff",
+   "poblacion": 10182,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.186
+  },
+  {
+   "h3": "886d20c461fffff",
+   "poblacion": 1461,
+   "competidores": 5,
+   "marginacion": "Medio",
+   "puntuacion": 0.027
+  },
+  {
+   "h3": "886d20c463fffff",
+   "poblacion": 3015,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.331
+  },
+  {
+   "h3": "886d20c467fffff",
+   "poblacion": 2349,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.258
+  },
+  {
+   "h3": "886d20c469fffff",
+   "poblacion": 68,
+   "competidores": 2,
+   "marginacion": "Medio",
+   "puntuacion": 0.002
+  },
+  {
+   "h3": "886d20c46bfffff",
+   "poblacion": 4636,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.254
+  },
+  {
+   "h3": "886d20c4cdfffff",
+   "poblacion": 215,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.024
+  },
+  {
+   "h3": "886d20c519fffff",
+   "poblacion": 760,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.042
+  },
+  {
+   "h3": "886d20c551fffff",
+   "poblacion": 170,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.009
+  },
+  {
+   "h3": "886d20c553fffff",
+   "poblacion": 1529,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.042
+  },
+  {
+   "h3": "886d20c557fffff",
+   "poblacion": 6072,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.333
+  },
+  {
+   "h3": "886d20c55bfffff",
+   "poblacion": 128,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.007
+  },
+  {
+   "h3": "886d20c601fffff",
+   "poblacion": 1906,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.209
+  },
+  {
+   "h3": "886d20c603fffff",
+   "poblacion": 3251,
+   "competidores": 5,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.059
+  },
+  {
+   "h3": "886d20c605fffff",
+   "poblacion": 1738,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.064
+  },
+  {
+   "h3": "886d20c607fffff",
+   "poblacion": 1526,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.056
+  },
+  {
+   "h3": "886d20c609fffff",
+   "poblacion": 1291,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.142
+  },
+  {
+   "h3": "886d20c60bfffff",
+   "poblacion": 2230,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.061
+  },
+  {
+   "h3": "886d20c60dfffff",
+   "poblacion": 613,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.067
+  },
+  {
+   "h3": "886d20c611fffff",
+   "poblacion": 1946,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.036
+  },
+  {
+   "h3": "886d20c613fffff",
+   "poblacion": 5774,
+   "competidores": 12,
+   "marginacion": "Bajo",
+   "puntuacion": 0.049
+  },
+  {
+   "h3": "886d20c615fffff",
+   "poblacion": 2307,
+   "competidores": 3,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.063
+  },
+  {
+   "h3": "886d20c617fffff",
+   "poblacion": 5946,
+   "competidores": 11,
+   "marginacion": "Bajo",
+   "puntuacion": 0.054
+  },
+  {
+   "h3": "886d20c619fffff",
+   "poblacion": 1758,
+   "competidores": 6,
+   "marginacion": "Medio",
+   "puntuacion": 0.028
+  },
+  {
+   "h3": "886d20c61bfffff",
+   "poblacion": 1639,
+   "competidores": 4,
+   "marginacion": "Medio",
+   "puntuacion": 0.036
+  },
+  {
+   "h3": "886d20c61dfffff",
+   "poblacion": 1582,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.058
+  },
+  {
+   "h3": "886d20c621fffff",
+   "poblacion": 4,
+   "competidores": 2,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c623fffff",
+   "poblacion": 1126,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.041
+  },
+  {
+   "h3": "886d20c627fffff",
+   "poblacion": 0,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c629fffff",
+   "poblacion": 0,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c62bfffff",
+   "poblacion": 307,
+   "competidores": 5,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.006
+  },
+  {
+   "h3": "886d20c631fffff",
+   "poblacion": 3392,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.074
+  },
+  {
+   "h3": "886d20c633fffff",
+   "poblacion": 3685,
+   "competidores": 10,
+   "marginacion": "Bajo",
+   "puntuacion": 0.037
+  },
+  {
+   "h3": "886d20c635fffff",
+   "poblacion": 5720,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.157
+  },
+  {
+   "h3": "886d20c637fffff",
+   "poblacion": 6236,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.114
+  },
+  {
+   "h3": "886d20c639fffff",
+   "poblacion": 2520,
+   "competidores": 22,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.012
+  },
+  {
+   "h3": "886d20c63bfffff",
+   "poblacion": 5253,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.115
+  },
+  {
+   "h3": "886d20c63dfffff",
+   "poblacion": 4551,
+   "competidores": 13,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.036
+  },
+  {
+   "h3": "886d20c641fffff",
+   "poblacion": 331,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.036
+  },
+  {
+   "h3": "886d20c643fffff",
+   "poblacion": 1416,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.155
+  },
+  {
+   "h3": "886d20c647fffff",
+   "poblacion": 422,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.046
+  },
+  {
+   "h3": "886d20c651fffff",
+   "poblacion": 5361,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.147
+  },
+  {
+   "h3": "886d20c653fffff",
+   "poblacion": 4372,
+   "competidores": 6,
+   "marginacion": "Medio",
+   "puntuacion": 0.069
+  },
+  {
+   "h3": "886d20c655fffff",
+   "poblacion": 2811,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.308
+  },
+  {
+   "h3": "886d20c657fffff",
+   "poblacion": 4261,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.156
+  },
+  {
+   "h3": "886d20c659fffff",
+   "poblacion": 1397,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.153
+  },
+  {
+   "h3": "886d20c65bfffff",
+   "poblacion": 4427,
+   "competidores": 5,
+   "marginacion": "Medio",
+   "puntuacion": 0.081
+  },
+  {
+   "h3": "886d20c65dfffff",
+   "poblacion": 422,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.046
+  },
+  {
+   "h3": "886d20c663fffff",
+   "poblacion": 58,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.006
+  },
+  {
+   "h3": "886d20c681fffff",
+   "poblacion": 2232,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.245
+  },
+  {
+   "h3": "886d20c685fffff",
+   "poblacion": 299,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.033
+  },
+  {
+   "h3": "886d20c689fffff",
+   "poblacion": 7982,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.876
+  },
+  {
+   "h3": "886d20c68bfffff",
+   "poblacion": 3509,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.385
+  },
+  {
+   "h3": "886d20c68dfffff",
+   "poblacion": 2348,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.129
+  },
+  {
+   "h3": "886d20c69dfffff",
+   "poblacion": 689,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.076
+  },
+  {
+   "h3": "886d20c6a1fffff",
+   "poblacion": 1222,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.134
+  },
+  {
+   "h3": "886d20c6a5fffff",
+   "poblacion": 2862,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.314
+  },
+  {
+   "h3": "886d20c6a7fffff",
+   "poblacion": 200,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.022
+  },
+  {
+   "h3": "886d20c6a9fffff",
+   "poblacion": 982,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.108
+  },
+  {
+   "h3": "886d20c6abfffff",
+   "poblacion": 156,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.017
+  },
+  {
+   "h3": "886d20c6adfffff",
+   "poblacion": 1090,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.12
+  },
+  {
+   "h3": "886d20c6c1fffff",
+   "poblacion": 3147,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.345
+  },
+  {
+   "h3": "886d20c6c3fffff",
+   "poblacion": 4405,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.121
+  },
+  {
+   "h3": "886d20c6c5fffff",
+   "poblacion": 4858,
+   "competidores": 16,
+   "marginacion": "Bajo",
+   "puntuacion": 0.031
+  },
+  {
+   "h3": "886d20c6c7fffff",
+   "poblacion": 10438,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.164
+  },
+  {
+   "h3": "886d20c6c9fffff",
+   "poblacion": 4210,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.462
+  },
+  {
+   "h3": "886d20c6cdfffff",
+   "poblacion": 6322,
+   "competidores": 16,
+   "marginacion": "Bajo",
+   "puntuacion": 0.041
+  },
+  {
+   "h3": "886d20c6d1fffff",
+   "poblacion": 237,
+   "competidores": 1,
+   "marginacion": "Alto",
+   "puntuacion": 0.013
+  },
+  {
+   "h3": "886d20c6d5fffff",
+   "poblacion": 1825,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.2
+  },
+  {
+   "h3": "886d20c6d7fffff",
+   "poblacion": 1185,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.13
+  },
+  {
+   "h3": "886d20c6e1fffff",
+   "poblacion": 6154,
+   "competidores": 9,
+   "marginacion": "Bajo",
+   "puntuacion": 0.067
+  },
+  {
+   "h3": "886d20c6e3fffff",
+   "poblacion": 3276,
+   "competidores": 7,
+   "marginacion": "Bajo",
+   "puntuacion": 0.045
+  },
+  {
+   "h3": "886d20c6e5fffff",
+   "poblacion": 4158,
+   "competidores": 17,
+   "marginacion": "Bajo",
+   "puntuacion": 0.025
+  },
+  {
+   "h3": "886d20c6e7fffff",
+   "poblacion": 3233,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.355
+  },
+  {
+   "h3": "886d20c6e9fffff",
+   "poblacion": 8231,
+   "competidores": 11,
+   "marginacion": "Bajo",
+   "puntuacion": 0.075
+  },
+  {
+   "h3": "886d20c6ebfffff",
+   "poblacion": 7502,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.206
+  },
+  {
+   "h3": "886d20c6edfffff",
+   "poblacion": 7719,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.282
+  },
+  {
+   "h3": "886d20d497fffff",
+   "poblacion": 16,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.002
+  },
+  {
+   "h3": "886d20d4b3fffff",
+   "poblacion": 237,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.026
+  },
+  {
+   "h3": "886d20d4bbfffff",
+   "poblacion": 2,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.0
+  }
+ ],
+ "top5": [
+  {
+   "h3": "886d208963fffff",
+   "lat": 18.025644,
+   "lng": -92.895476,
+   "explicacion": "9,117 habitantes y 0 cafeterías en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d208929fffff",
+   "lat": 18.017894,
+   "lng": -92.899806,
+   "explicacion": "8,477 habitantes y 0 cafeterías en la zona. Nivel de marginación: Bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c689fffff",
+   "lat": 17.97226,
+   "lng": -92.907867,
+   "explicacion": "7,982 habitantes y 0 cafeterías en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c457fffff",
+   "lat": 17.962323,
+   "lng": -92.95697,
+   "explicacion": "4,552 habitantes y 0 cafeterías en la zona. Nivel de marginación: Bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c6c9fffff",
+   "lat": 17.995076,
+   "lng": -92.903837,
+   "explicacion": "4,210 habitantes y 0 cafeterías en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  }
+ ],
+ "competidores": [
+  {
+   "nombre": "38348 STARBUCKS PASEO TABASCO",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "38396 STARBUCKS CIUDAD DEPORTIVA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.97766839,
+   "lng": -92.94342133,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "38451 STARBUCKS ALTABRISA TABASCO",
+   "colonia": "PLUTARCO ELIAS CALLES",
+   "lat": 17.96775555,
+   "lng": -92.94104179,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "38550 STARBUCKS PLAZA MALLORCA",
+   "colonia": "MULTIOCHENTA",
+   "lat": 18.00420138,
+   "lng": -92.95555424,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "38649 STARBUCKS SENDERO VILLAHERMOSA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.0193872,
+   "lng": -92.91093532,
+   "h3": "886d20892dfffff"
+  },
+  {
+   "nombre": "ADIU CACAO Y CHOCOLATE",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.99180482,
+   "lng": -92.94681744,
+   "h3": "886d20c631fffff"
+  },
+  {
+   "nombre": "AGUA JUGOS Y LICUADOS PEREZ",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00011544,
+   "lng": -92.91274599,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "AGUAS Y JUGOS DE FRUTAS NATURALES",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97311204,
+   "lng": -92.96152284,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "AMARENA GELATO BAKERY",
+   "colonia": "FLORIDA",
+   "lat": 17.99463078,
+   "lng": -92.93318019,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "ANGEL GURMET",
+   "colonia": "PLUTARCO ELIAS CALLES",
+   "lat": 17.96879748,
+   "lng": -92.92051486,
+   "h3": "886d20c68dfffff"
+  },
+  {
+   "nombre": "ANNIAT REPOSTERIA BOUTIQUE",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00089282,
+   "lng": -92.94131403,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "ANTIGUO CAFETE",
+   "colonia": "ATASTA",
+   "lat": 17.98597566,
+   "lng": -92.95454071,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "ANTOJAMBRE PIZZA Y SNACKS",
+   "colonia": "OLMECA",
+   "lat": 18.03451579,
+   "lng": -92.89669715,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "ANTOJITOS CREPAS CREPALMA",
+   "colonia": "ANACLETO CANABAL 1RA SECCION",
+   "lat": 17.9662462,
+   "lng": -93.00490491,
+   "h3": "886d20c55bfffff"
+  },
+  {
+   "nombre": "ANTOJITOS LA PASADITA",
+   "colonia": "MAGISTERIAL",
+   "lat": 18.00845403,
+   "lng": -92.92683522,
+   "h3": "886d20c61dfffff"
+  },
+  {
+   "nombre": "ANTOJITOS Y JUGOS",
+   "colonia": "GUAYABAL",
+   "lat": 17.97156486,
+   "lng": -92.92667622,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "AUXILIAR DE BRAVO SUR",
+   "colonia": "BOSQUES DE VILLA HERMOSA",
+   "lat": 18.00679412,
+   "lng": -92.94669159,
+   "h3": "886d20c607fffff"
+  },
+  {
+   "nombre": "AVENAS TAPIJULAPA",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00220981,
+   "lng": -92.95447046,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "AVENAS TAPILAES",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97062811,
+   "lng": -92.9484182,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "AXOLOTL",
+   "colonia": "BOSQUES DE VILLAHERMOSA",
+   "lat": 18.0060221,
+   "lng": -92.94682155,
+   "h3": "886d20c607fffff"
+  },
+  {
+   "nombre": "BABY PANCAKES",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00220981,
+   "lng": -92.95447046,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "BASSILIO",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97062811,
+   "lng": -92.9484182,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "BISQUETS Y CAFE SIN NOMBRE",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98535123,
+   "lng": -92.94738819,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "BIZZERS",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "BORWINGS",
+   "colonia": "NUEVA VILLAHERMOSA",
+   "lat": 17.99047685,
+   "lng": -92.927319,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "BULGARO HELADOS Y SMOTIES",
+   "colonia": "INFONAVIT CIUDAD INDUSTRIAL",
+   "lat": 18.02686159,
+   "lng": -92.90210909,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "BURB SISLAND",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "CACAO NATIVA",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "CAFE A CABAÑA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.99117495,
+   "lng": -92.94676502,
+   "h3": "886d20c631fffff"
+  },
+  {
+   "nombre": "CAFE A PAN",
+   "colonia": "GUADALUPE",
+   "lat": 17.9747932,
+   "lng": -92.94604715,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "CAFE DEL CORREO",
+   "colonia": "CENTRO",
+   "lat": 17.9899679,
+   "lng": -92.91916822,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "CAFE EL PESCADOR",
+   "colonia": "CENTRO",
+   "lat": 17.98871234,
+   "lng": -92.92112619,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "CAFE ELEMENTOS",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99819041,
+   "lng": -92.94618767,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "CAFE ENOLA",
+   "colonia": "CENTRO",
+   "lat": 17.98843509,
+   "lng": -92.91781687,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00101442,
+   "lng": -92.94177896,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "OROPEZA",
+   "lat": 18.00032032,
+   "lng": -92.93761378,
+   "h3": "886d20c615fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "CARRIZAL",
+   "lat": 17.98827292,
+   "lng": -92.96665094,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99533824,
+   "lng": -92.94287651,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "CARRIZAL",
+   "lat": 17.98906373,
+   "lng": -92.96559057,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97611032,
+   "lng": -92.93971255,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "CENTRO",
+   "lat": 17.98850923,
+   "lng": -92.91858577,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97990597,
+   "lng": -92.94008754,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "ESPEJO 2",
+   "lat": 17.99647423,
+   "lng": -92.9535691,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "GUAYABAL",
+   "lat": 17.97142015,
+   "lng": -92.9239113,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "CASA BLANCA 1RA SECCION",
+   "lat": 18.00094204,
+   "lng": -92.92551525,
+   "h3": "886d20c611fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA DENTRO DE CHEDRAUI",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98005822,
+   "lng": -92.93991663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "CAFE LA CABAÑA GALERIAS",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "CAFE MEXICO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01908921,
+   "lng": -92.93835762,
+   "h3": "886d20c60bfffff"
+  },
+  {
+   "nombre": "CAFE NICOLETA",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.96202995,
+   "lng": -93.01526207,
+   "h3": "886d20c551fffff"
+  },
+  {
+   "nombre": "CAFETERIA",
+   "colonia": "CARRIZAL",
+   "lat": 18.01620566,
+   "lng": -92.95351487,
+   "h3": "886d20c605fffff"
+  },
+  {
+   "nombre": "CAFETERIA 37 BATALLON DE INFANTERIA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98326436,
+   "lng": -92.94166254,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "CAFETERIA AFGOGATO",
+   "colonia": "SABINA",
+   "lat": 17.96017727,
+   "lng": -92.95239922,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "CAFETERIA ALVAREZ",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "CAFETERIA CAFETOMIA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.97774672,
+   "lng": -92.95180212,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "CAFETERIA CBTIS 163",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97419518,
+   "lng": -92.96525228,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "CAFETERIA CENTRICO",
+   "colonia": "CENTRO",
+   "lat": 17.99461206,
+   "lng": -92.92388038,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "CAFETERIA CHATEAU",
+   "colonia": "CENTRO",
+   "lat": 17.99775626,
+   "lng": -92.92731938,
+   "h3": "886d20c611fffff"
+  },
+  {
+   "nombre": "CAFETERIA CLINICA LA CEIBA",
+   "colonia": "LA CEIBA",
+   "lat": 17.97347222,
+   "lng": -92.94446369,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "CAFETERIA COLD SWEET",
+   "colonia": "PUNTA BRAVA",
+   "lat": 17.96951749,
+   "lng": -92.96704703,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "CAFETERIA CONALEP",
+   "colonia": "VICENTE GUERRERO",
+   "lat": 18.03321805,
+   "lng": -92.8987131,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "CAFETERIA DE LA 30 ZONA MILITAR",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98729323,
+   "lng": -92.94040959,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "CAFETERIA DE LA PRIMARIA NIÑOS HEROES",
+   "colonia": "MULTIOCHENTA",
+   "lat": 18.00005567,
+   "lng": -92.95277983,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "CAFETERIA DE LOS JUZGADOS",
+   "colonia": "VILLA HERMOSA",
+   "lat": 17.98736441,
+   "lng": -92.9421782,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "CAFETERIA DE OLIMPIA XXI",
+   "colonia": "EMILIANO ZAPATA",
+   "lat": 18.00695357,
+   "lng": -92.96602591,
+   "h3": "886d20c621fffff"
+  },
+  {
+   "nombre": "CAFETERIA DE UVM TU KAFETA",
+   "colonia": "GUADALUPE",
+   "lat": 17.9718694,
+   "lng": -92.94811425,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "CAFETERIA DEL CBTIS 32 SIN NOMBRE",
+   "colonia": "REFORMA",
+   "lat": 17.97910494,
+   "lng": -92.92786826,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "CAFETERIA DEL CECYTE #7",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00936413,
+   "lng": -92.93961554,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "CAFETERIA DEL HOSPITAL DEL NIÑO JAGUAR NEGRO",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.97816102,
+   "lng": -92.95396909,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "CAFETERIA DEL MUSEO INTERACTIVO PAPAGAYO",
+   "colonia": "EMILIANO ZAPATA",
+   "lat": 18.0069313,
+   "lng": -92.96597117,
+   "h3": "886d20c621fffff"
+  },
+  {
+   "nombre": "CAFETERIA DEL PLANTEL",
+   "colonia": "ESPEJO 2",
+   "lat": 17.99559517,
+   "lng": -92.95470518,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "CAFETERIA DIVINO CIELO",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99802101,
+   "lng": -92.9409866,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "CAFETERIA DULCE DESCANSO",
+   "colonia": "EL RECREO",
+   "lat": 18.01247905,
+   "lng": -92.92407185,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "CAFETERIA EL AROMA DEL SABOR",
+   "colonia": "CASA BLANCA",
+   "lat": 17.99978181,
+   "lng": -92.914074,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "CAFETERIA EL CAFE DE TUS OJOS",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00690926,
+   "lng": -92.93845233,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "CAFETERIA EL FRAPIUX CHOCO",
+   "colonia": "CENTRO",
+   "lat": 17.99337696,
+   "lng": -92.91939646,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "CAFETERIA EL RINCON DE MARIO",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "CAFETERIA ESCOLAR",
+   "colonia": "INSURGENTES",
+   "lat": 18.02991927,
+   "lng": -92.90351627,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "CAFETERIA ESCOLAR",
+   "colonia": "INSURGENTES",
+   "lat": 18.02991927,
+   "lng": -92.90351627,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "CAFETERIA EVELANDIA",
+   "colonia": "1RO DE MAYO",
+   "lat": 17.97913446,
+   "lng": -92.9338779,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "CAFETERIA GLORIA JEANS",
+   "colonia": "CARRIZAL",
+   "lat": 17.98906373,
+   "lng": -92.96559057,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "CAFETERIA GLORIA JEANS ESTACIONAMIENTO",
+   "colonia": "CARRIZAL",
+   "lat": 17.98906373,
+   "lng": -92.96559057,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "CAFETERIA GOURMET CO.FFREE",
+   "colonia": "ATASTA",
+   "lat": 17.9824515,
+   "lng": -92.95118514,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "CAFETERIA IDEL CEBETIS 32 NO.3",
+   "colonia": "REFORMA",
+   "lat": 17.97910494,
+   "lng": -92.92786826,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "CAFETERIA II CBTIS 32",
+   "colonia": "REFORMA",
+   "lat": 17.97910494,
+   "lng": -92.92786826,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "CAFETERIA LA MAS QUERIDA DE CHAVITA ALVAREZ",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "CAFETERIA LOS CAUDILLOS",
+   "colonia": "CARRIZAL",
+   "lat": 18.01668263,
+   "lng": -92.95334488,
+   "h3": "886d20c605fffff"
+  },
+  {
+   "nombre": "CAFETERIA LUNGO",
+   "colonia": "CENTRO",
+   "lat": 18.00028687,
+   "lng": -92.92706307,
+   "h3": "886d20c611fffff"
+  },
+  {
+   "nombre": "CAFETERIA PAPIYON",
+   "colonia": "JESUS GARCIA",
+   "lat": 18.0018731,
+   "lng": -92.93392532,
+   "h3": "886d20c615fffff"
+  },
+  {
+   "nombre": "CAFETERIA RESTAURANT CAFETO TABASCO",
+   "colonia": "GUAYABAL",
+   "lat": 17.98051942,
+   "lng": -92.92398438,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "CAFETERIA SIN NOMBRE",
+   "colonia": "ESPEJO 1",
+   "lat": 17.99055122,
+   "lng": -92.95706544,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "CAFETERIA SIN NOMBRE",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97353456,
+   "lng": -92.96592804,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "CAFETERIA SOL Y LUNA",
+   "colonia": "EL RECREO",
+   "lat": 18.01264084,
+   "lng": -92.92313334,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "CAFETERIA TECMILENIO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01894332,
+   "lng": -92.93447852,
+   "h3": "886d20c60bfffff"
+  },
+  {
+   "nombre": "CAFETERIA TECNOLOGICO",
+   "colonia": "INDECO",
+   "lat": 18.02439852,
+   "lng": -92.90324726,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "CAFETERIA THE ITALIAN COFFE",
+   "colonia": "PARQUE LOGISTICO INDUSTRIAL TABASCO",
+   "lat": 17.98731694,
+   "lng": -92.9894248,
+   "h3": "886d20c469fffff"
+  },
+  {
+   "nombre": "CAFETERIA VACAMA",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.97595068,
+   "lng": -92.95333405,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "CAFETERIA VICGER",
+   "colonia": "GAVIOTAS SUR EXPLANADA",
+   "lat": 17.98064665,
+   "lng": -92.90782249,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "CAFETERIA WAKAMULLI",
+   "colonia": "FRAMBOYANES",
+   "lat": 18.0086407,
+   "lng": -92.92242129,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "CAFETERIA ZONA LIBRE",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97807169,
+   "lng": -92.93890438,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "CAFETERÍAS, FUENTES DE SODAS, NEVERÍAS, REFRESQUERÍAS Y SIMILARES SIN NOMBRE",
+   "colonia": "ANACLETO CANABAL",
+   "lat": 17.97283752,
+   "lng": -92.99678144,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "CAFFENIO SUCURSAL TABASCO",
+   "colonia": "CIUDAD INDUSTRIAL",
+   "lat": 18.03519258,
+   "lng": -92.90893177,
+   "h3": "886d208965fffff"
+  },
+  {
+   "nombre": "CAFFETERIA EL AMIGO",
+   "colonia": "ARBOLEDAS",
+   "lat": 17.99800188,
+   "lng": -92.92312572,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "CASA ALLENDE",
+   "colonia": "CENTRO",
+   "lat": 17.9867484,
+   "lng": -92.92088853,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "CHIOS COFFEE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01260541,
+   "lng": -92.92259519,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "CLUB DE NUTRICION",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99189219,
+   "lng": -92.92387477,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "CLUB DE NUTRICION SIN NOMBRE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02405522,
+   "lng": -92.92331861,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "CLUB VIVE MEJOR",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97404322,
+   "lng": -92.96489691,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "COBU SNACKS",
+   "colonia": "ESPEJO 2",
+   "lat": 17.99877851,
+   "lng": -92.95573072,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "COCOA MIA",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.99292455,
+   "lng": -92.93409322,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "COFFE QUILLOS GOURMET",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97711186,
+   "lng": -92.94135129,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "COFFEE ROOSE",
+   "colonia": "BUENAVISTA",
+   "lat": 17.96252532,
+   "lng": -93.01057179,
+   "h3": "886d20c553fffff"
+  },
+  {
+   "nombre": "COMIDA ORGANICA PITAHAYA CENTRAL",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00724405,
+   "lng": -92.94065695,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "COMITE ESCOLAR DE PRODUCCION Y CONSUMO EL BUEN SABOR",
+   "colonia": "CENTRO",
+   "lat": 17.98937493,
+   "lng": -92.92342256,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "COOPERATIVA",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.95692918,
+   "lng": -93.01514915,
+   "h3": "886d20c519fffff"
+  },
+  {
+   "nombre": "COOPERATIVA DE ESC PRIM AQUILES SERDAN",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97994426,
+   "lng": -92.92136369,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "COOPERATIVA DE ESCUELA LICEO",
+   "colonia": "VILLA LAS FUENTES",
+   "lat": 17.96663106,
+   "lng": -92.95524596,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "COOPERATIVA DE LA IGLESIA MONTE DE LOS OLIVOS",
+   "colonia": "LAS DELICIAS",
+   "lat": 17.97156407,
+   "lng": -92.96826393,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "COOPERATIVA DE LA PRIMARIA",
+   "colonia": "CENTRO",
+   "lat": 17.98912072,
+   "lng": -92.9219509,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "COOPERATIVA DEL CECYTE 12",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97322,
+   "lng": -92.98891768,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "COOPERATIVA DEL COBACH PLANTEL 30",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.98152985,
+   "lng": -92.91688492,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "COOPERATIVA ESC PRIM ISAIAS DE DIOS VEITES",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97994426,
+   "lng": -92.92136369,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "COOPERATIVA ESC PRIMARIA DOLORES OCAÑA BRINDIS TURNO VESPERTINO",
+   "colonia": "TAMULTE",
+   "lat": 17.97094312,
+   "lng": -92.95851541,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "COOPERATIVA ESCOLAR",
+   "colonia": "SABINA",
+   "lat": 17.9618489,
+   "lng": -92.94807,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "COOPERATIVA ESCOLAR LA INDEPENDECIA TECNICA 39",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97821428,
+   "lng": -92.90721321,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "COOPERATIVA ESTUDIANTIL",
+   "colonia": "VILLA LOS ARCOS",
+   "lat": 17.9758298,
+   "lng": -92.96162122,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "COOPRERATIVA DE LA ESCUELA SECUNDARIA TECNICA NUMERO 43",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97326116,
+   "lng": -92.99047531,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "CRAZY JUGOS AND FOOD",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01897686,
+   "lng": -92.93437904,
+   "h3": "886d20c60bfffff"
+  },
+  {
+   "nombre": "CREMPONCH",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.99773042,
+   "lng": -92.93800609,
+   "h3": "886d20c615fffff"
+  },
+  {
+   "nombre": "CREPAS",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98005822,
+   "lng": -92.93991663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "CREPAS Y CHAMOYADAS CRIS",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97859107,
+   "lng": -92.90735298,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "CREPAS Y FRAPPES BESO DE ANGEL",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00220981,
+   "lng": -92.95447046,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "CREPAS Y KUKIS",
+   "colonia": "BUENAVISTA",
+   "lat": 17.96252532,
+   "lng": -93.01057179,
+   "h3": "886d20c553fffff"
+  },
+  {
+   "nombre": "CREPERIA LA PECHE GOURMET",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "CREPISIMO",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00220981,
+   "lng": -92.95447046,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "CREPITALIA",
+   "colonia": "LIDIA ESTHER",
+   "lat": 17.99764827,
+   "lng": -92.92853313,
+   "h3": "886d20c611fffff"
+  },
+  {
+   "nombre": "CREPOLIS",
+   "colonia": "LA CEIBA",
+   "lat": 17.97416622,
+   "lng": -92.94406476,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "CRREPERIA CREPALMAS",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97317178,
+   "lng": -92.97988102,
+   "h3": "886d20c40dfffff"
+  },
+  {
+   "nombre": "DAIRI QUEEN BUGAMBILIA",
+   "colonia": "OROPEZA",
+   "lat": 17.99793896,
+   "lng": -92.94154415,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "DAIRI QUEEN GALERIA TABASCO 2000",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN 27 DE FEBRERO",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98279515,
+   "lng": -92.94095187,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN 27 DE FEBRERO",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98271429,
+   "lng": -92.94104971,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN EUROPLAZA",
+   "colonia": "CARRIZAL",
+   "lat": 17.98770117,
+   "lng": -92.96314154,
+   "h3": "886d20c44bfffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN INDUSTRIAL",
+   "colonia": "CASA BLANCA 2A. SECC",
+   "lat": 18.01835928,
+   "lng": -92.90963961,
+   "h3": "886d20892dfffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN INDUSTRIAL",
+   "colonia": "CASA BLANCA 2DA SECCION",
+   "lat": 18.01786255,
+   "lng": -92.90995745,
+   "h3": "886d20892dfffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN JUAREZ CENTRO",
+   "colonia": "CENTRO",
+   "lat": 17.99090504,
+   "lng": -92.91808386,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN LAS AMERICAS",
+   "colonia": "TIERRA COLORADA",
+   "lat": 18.01364324,
+   "lng": -92.92018908,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN PLAZA CRISTAL",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.98007883,
+   "lng": -92.93999621,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN SAN LUIS",
+   "colonia": "TAMULTE",
+   "lat": 17.96852687,
+   "lng": -92.94747012,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "DAIRY QUEEN VENTA DE HELADOS",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99792918,
+   "lng": -92.94153057,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "DELICIAS SIN CULPA",
+   "colonia": "COLONIA GAVIOTAS NORTE",
+   "lat": 17.98529928,
+   "lng": -92.91485283,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "DESAYUNOS ESTACION GANADERA",
+   "colonia": "ATASTA",
+   "lat": 17.98640194,
+   "lng": -92.96487644,
+   "h3": "886d20c44bfffff"
+  },
+  {
+   "nombre": "DESAYUNOS FRUIT STATION",
+   "colonia": "ANACLETO CANABAL 1RA SECCION",
+   "lat": 17.98029464,
+   "lng": -92.98776069,
+   "h3": "886d20c469fffff"
+  },
+  {
+   "nombre": "DILEMA CAFE SHOP",
+   "colonia": "ATASTA",
+   "lat": 17.98049939,
+   "lng": -92.94999902,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "DISTRIBUIDORA NATURA FRANCO",
+   "colonia": "INFONAVIT CIUDAD INDUSTRIAL",
+   "lat": 18.02675721,
+   "lng": -92.90252174,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "EL CAFE DE LA NONNA",
+   "colonia": "PLAZA VILLA HERMOSA",
+   "lat": 17.96268001,
+   "lng": -92.95236071,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "EL CAFETALERO",
+   "colonia": "CENTRO",
+   "lat": 17.99094823,
+   "lng": -92.91757037,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "EL CAPITAN CAFE & DELI",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "EL NEGRITO MARQUESITAS",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.99629865,
+   "lng": -92.93910732,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "EL OTE",
+   "colonia": "ATASTA",
+   "lat": 17.97778009,
+   "lng": -92.94264564,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "EL OTE",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "EL OTE",
+   "colonia": "REAL DEL SUR",
+   "lat": 17.96644078,
+   "lng": -92.94883623,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "ENSALADETTI",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "ENTRE AROMAS",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "ESTABLECIMIENTO AUXILIAR DE LA CAFETERIA DE LA 30 ZONA MILITAR",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98710098,
+   "lng": -92.94021286,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "ESTACION FIT",
+   "colonia": "CENTRO",
+   "lat": 17.99338349,
+   "lng": -92.91737063,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "FIANCHETTO",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99259708,
+   "lng": -92.92750553,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "FINCA ROCIO CHOCOLATE",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00231033,
+   "lng": -92.94541223,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "FIT MUNCHIE BAR",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00333729,
+   "lng": -92.95663602,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "FRESITAS LILY",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.9609271,
+   "lng": -93.0148516,
+   "h3": "886d20c553fffff"
+  },
+  {
+   "nombre": "FUENTES DE SODA",
+   "colonia": "REFORMA",
+   "lat": 17.98549569,
+   "lng": -92.93027421,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "GALERIA DE ARTE MDC CAFETERIA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.99171707,
+   "lng": -92.94665478,
+   "h3": "886d20c631fffff"
+  },
+  {
+   "nombre": "GLORIA JEANS COFFEES",
+   "colonia": "ATASTA",
+   "lat": 17.97778009,
+   "lng": -92.94264564,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "GOLD 71 CAFE GOURMET",
+   "colonia": "CENTRO",
+   "lat": 17.98661198,
+   "lng": -92.92474005,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "GOLD71 CAFE GOURMENT",
+   "colonia": "GALAXIA",
+   "lat": 17.99972277,
+   "lng": -92.94947534,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "GONG CHA",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "HAAGEN-DAZS POSTRES",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "HELADERIA",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97344599,
+   "lng": -92.98101758,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "HELADERIA MAY",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97622775,
+   "lng": -92.91207685,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "HELADOS DAIRY QUEEN",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "HELADOS HELADOS",
+   "colonia": "CENTRO",
+   "lat": 17.98904545,
+   "lng": -92.91889102,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "HELADOS HOLANDA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02057228,
+   "lng": -92.91226044,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "HELADOS KOMBO",
+   "colonia": "CENTRO",
+   "lat": 17.99529349,
+   "lng": -92.91392576,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "HELADOS MINGOS",
+   "colonia": "VILLAHERMOSA",
+   "lat": 17.97089127,
+   "lng": -92.97077674,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "HELADOS Y CHAMOYADAS TOCUMBO",
+   "colonia": "GUAYABAL",
+   "lat": 17.97173656,
+   "lng": -92.92392658,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "HORCHATA LA CAEDRAL EL SEÑOR DE TABASCO",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.9887362,
+   "lng": -92.92821888,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "HORCHATAS DE LA CATEDRAL",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.99079579,
+   "lng": -92.93193194,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "HYDRIC SABOR",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02200799,
+   "lng": -92.91977635,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "I IK BAJLUM CAFE",
+   "colonia": "CENTRO",
+   "lat": 17.99001593,
+   "lng": -92.91867368,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "ISVH20 RUTA CAFE LLEGADAS VILLA",
+   "colonia": "CENTRO",
+   "lat": 17.99651273,
+   "lng": -92.92217617,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "IT G02",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02387101,
+   "lng": -92.91342659,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "JAGUAR NEGRO",
+   "colonia": "NUEVA VILLAHERMOSA",
+   "lat": 17.99435445,
+   "lng": -92.92773199,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "JUGERIA LA GLORIA",
+   "colonia": "COLONIA GAVIOTAS NORTE",
+   "lat": 17.98529928,
+   "lng": -92.91485283,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "JUGERIA SHADAY",
+   "colonia": "GUAYABAL",
+   "lat": 17.97160972,
+   "lng": -92.92841275,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "JUGO 100 NATURAL",
+   "colonia": "MULTIOCHENTA",
+   "lat": 18.00387809,
+   "lng": -92.95095227,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "JUGOS ESTRELLAS",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.9593553,
+   "lng": -93.01588422,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "JUGOS MILTON",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00382289,
+   "lng": -92.94030089,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "JUGOS Y AGUAS FRESCAS",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00346335,
+   "lng": -92.94047923,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "JUGOS Y ANTOJITOS SIN NOMBRE",
+   "colonia": "CENTRO",
+   "lat": 17.99767681,
+   "lng": -92.91356387,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y COCTELES DE FRUTA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR EXPLANADA",
+   "lat": 17.98126677,
+   "lng": -92.91172434,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICAUDOS JADE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.0122841,
+   "lng": -92.92437704,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADO PLAYITA",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00134731,
+   "lng": -92.91262566,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS CALIFORNIA",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS CHUCHOS",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS DEL MERCADO",
+   "colonia": "REFORMA",
+   "lat": 17.97957059,
+   "lng": -92.92954875,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS DELICIOSA",
+   "colonia": "CENTRO",
+   "lat": 17.98937644,
+   "lng": -92.91885304,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS DOÑA VERO",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00011544,
+   "lng": -92.91274599,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS EL AVATAR",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.99306701,
+   "lng": -92.93429954,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS EL COKITO",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97412696,
+   "lng": -92.96447505,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS EL GUIRI GUIRI",
+   "colonia": "CARRIZAL",
+   "lat": 17.99222189,
+   "lng": -92.96523339,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS EL LIMONJITO",
+   "colonia": "ATASTA",
+   "lat": 17.98173515,
+   "lng": -92.95883763,
+   "h3": "886d20c44bfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS EL LIMONJITO",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97151846,
+   "lng": -92.94921068,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS EL REY",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS ENFRUTA2",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.96923077,
+   "lng": -92.96171632,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS KADESH",
+   "colonia": "CASA BLANCA",
+   "lat": 17.99970605,
+   "lng": -92.91906351,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS LA BENDICION DE DIOS",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98535123,
+   "lng": -92.94738819,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS LA ESPERANZA",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS LAS DELICIAS",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.97595068,
+   "lng": -92.95333405,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS LAS DELICIAS",
+   "colonia": "REFORMA",
+   "lat": 17.98258598,
+   "lng": -92.92934502,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS LAS DELICIAS",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS LAS GUERAS",
+   "colonia": "CENTRO",
+   "lat": 17.99767681,
+   "lng": -92.91356387,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS MI LUPITA",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS MOLINA",
+   "colonia": "INFONAVIT INDUSTRIAL",
+   "lat": 18.02778393,
+   "lng": -92.90161442,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS PASCUAL",
+   "colonia": "CENTRO",
+   "lat": 17.99767681,
+   "lng": -92.91356387,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS PLAYA AZUL",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS RAQUEL",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS SARITA",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "JUGOS Y LICUADOS TLALOC",
+   "colonia": "REFORMA",
+   "lat": 17.97957059,
+   "lng": -92.92954875,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "JUGOS Y LIQUADOS BIXHIIDE",
+   "colonia": "ATASTA",
+   "lat": 17.98325721,
+   "lng": -92.95621928,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "JUGUERIA CHANCLASO",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98535123,
+   "lng": -92.94738819,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "JUGUERIA DELIT FRUIT",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.98958589,
+   "lng": -92.93230815,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "JUGUERIA EL POBLANO",
+   "colonia": "CENTRO",
+   "lat": 17.99384402,
+   "lng": -92.92123023,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "JUGUERIA EL PODER DE LOS JUGOS",
+   "colonia": "INFONAVIT CIUDAD INDUSTRIAL",
+   "lat": 18.02471609,
+   "lng": -92.90354815,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "JUGUERIA LA DIETA FELIZ",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "JUGUERIA LA FUENTE",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGUERIA LA TROPICAL",
+   "colonia": "REFORMA",
+   "lat": 17.97957059,
+   "lng": -92.92954875,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "JUGUERIA LAGUNAS",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98535123,
+   "lng": -92.94738819,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "JUGUERIA MAXIFRUTAS",
+   "colonia": "LA MANGA II",
+   "lat": 17.99784904,
+   "lng": -92.91098486,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "JUGUERIA OASIS DE LA BENDICION",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97739498,
+   "lng": -92.93926641,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "JUGUERIA RIO DE AGUA VIVA",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00011544,
+   "lng": -92.91274599,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "JUGUERIA SIN NOMBRE",
+   "colonia": "REFORMA",
+   "lat": 17.97957059,
+   "lng": -92.92954875,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "JUGUERIA SIN NOMBRE",
+   "colonia": "CASA BLANCA",
+   "lat": 17.99987296,
+   "lng": -92.91784751,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "JUGUERIA VIVIR MEJOR",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97389256,
+   "lng": -92.96585596,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "KALI KAFE",
+   "colonia": "CENTRO",
+   "lat": 17.98856803,
+   "lng": -92.91964153,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "KOKIS BONELES",
+   "colonia": "GAVIOTAS SUR EXPLANADA",
+   "lat": 17.98030791,
+   "lng": -92.90877599,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "KOMBO HELADOS",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "L&G PROTEIN CLUB",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97402628,
+   "lng": -92.97891556,
+   "h3": "886d20c447fffff"
+  },
+  {
+   "nombre": "LA BUTIFARRA",
+   "colonia": "VILLA HERMOSA",
+   "lat": 17.99870802,
+   "lng": -92.94631387,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "LA CAFE",
+   "colonia": "1RO DE MAYO",
+   "lat": 17.97403792,
+   "lng": -92.93997956,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "LA CATEDRAL DEL SABOR",
+   "colonia": "CENTRO",
+   "lat": 17.986669,
+   "lng": -92.91981426,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "LA CREPERIA",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "LA CREPERIA",
+   "colonia": "GUAYABAL",
+   "lat": 17.97204892,
+   "lng": -92.92386522,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LA PECHE GOURMET",
+   "colonia": "CENTRO",
+   "lat": 17.99741604,
+   "lng": -92.92112372,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "VILLAHERMOSA",
+   "lat": 17.97089127,
+   "lng": -92.97077674,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "ATASTA",
+   "lat": 17.97778009,
+   "lng": -92.94264564,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98005822,
+   "lng": -92.93991663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "CARRIZAL",
+   "lat": 17.98906373,
+   "lng": -92.96559057,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02057228,
+   "lng": -92.91226044,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02057228,
+   "lng": -92.91226044,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "LA CREPERIA LE PECHE GOURMET VENTA DE CREPAS",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "LA ESQUINA DEL BUEN CAFE",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "LA LONCHERIA",
+   "colonia": "CENTRO",
+   "lat": 17.98958801,
+   "lng": -92.92368084,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "LA ORGANICA",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99533194,
+   "lng": -92.92784972,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "LA PATRONA DEL CAFE",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97062811,
+   "lng": -92.9484182,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "LA PIÑA CRAZY",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.9965283,
+   "lng": -92.93816389,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "LA VILLA MICHOACANA VILLAHERMOSA",
+   "colonia": "CENTRO",
+   "lat": 17.99850448,
+   "lng": -92.92059089,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "LAS PEJE MICHES",
+   "colonia": "TAMULTE",
+   "lat": 17.96788979,
+   "lng": -92.95990377,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "LAUT COMMUNAL COFFEE",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00333729,
+   "lng": -92.95663602,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "LICUADO Y ANTOJITOS",
+   "colonia": "GUAYABAL",
+   "lat": 17.97163869,
+   "lng": -92.92853497,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "LOS COCOS",
+   "colonia": "VILLA HERMOSA",
+   "lat": 17.9644317,
+   "lng": -92.96283631,
+   "h3": "886d20c40bfffff"
+  },
+  {
+   "nombre": "LYON PEACE MANGA CAFE",
+   "colonia": "CENTRO",
+   "lat": 17.98601238,
+   "lng": -92.92384341,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "MANI SNACK",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99266292,
+   "lng": -92.93071532,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "MARQUESITAS MATUX",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98005822,
+   "lng": -92.93991663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "MERCADITO FITCLUD",
+   "colonia": "CENTRO",
+   "lat": 17.99253873,
+   "lng": -92.9162968,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "MINI TIENDITA NIÑOS HEROES",
+   "colonia": "INFONAVIT CIUDAD INDUSTRIAL",
+   "lat": 18.02568745,
+   "lng": -92.90023575,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "MONKEY BROTHERS JUICE BAR COFFE",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00202841,
+   "lng": -92.95804573,
+   "h3": "886d20c623fffff"
+  },
+  {
+   "nombre": "MOYO HELEDOS",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "MR WINS",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98452101,
+   "lng": -92.93435396,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "NANA PALETAS HELADOS ARTESANALES",
+   "colonia": "EL RECREO",
+   "lat": 18.01543978,
+   "lng": -92.92763408,
+   "h3": "886d20c657fffff"
+  },
+  {
+   "nombre": "NEVERIA DELEITES",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97603256,
+   "lng": -92.9115686,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "NEVERIA DELIT...NATURALMENTE DELICIOSO",
+   "colonia": "NINGUNO",
+   "lat": 18.00053033,
+   "lng": -92.94103742,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "NUTRISA",
+   "colonia": "CASA BLANCA 2DA. SECCION",
+   "lat": 18.0210127,
+   "lng": -92.91259104,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "OCHO HELADERIA DE ORIGEN",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00220981,
+   "lng": -92.95447046,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "OFICINAS OPEREADORA ADSUR",
+   "colonia": "OROPEZA",
+   "lat": 17.99762112,
+   "lng": -92.94108122,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "OTUBA ALIMENTO SALUDABLE",
+   "colonia": "CENTRO",
+   "lat": 17.99502879,
+   "lng": -92.92465573,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "PALETAS Y HELADOS SHADAY",
+   "colonia": "CENTRO",
+   "lat": 17.99741604,
+   "lng": -92.92112372,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "PAN COMIDO CAFETERIA",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00202841,
+   "lng": -92.95804573,
+   "h3": "886d20c623fffff"
+  },
+  {
+   "nombre": "PANUCHOLANDIA",
+   "colonia": "DEPORTIVA",
+   "lat": 17.97728092,
+   "lng": -92.94270388,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "PARISSI CAFE",
+   "colonia": "CENTRO",
+   "lat": 17.98801614,
+   "lng": -92.91873912,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "PASTELERIA ZARZAMORA",
+   "colonia": "LOMAS DEL DORADO",
+   "lat": 17.95860593,
+   "lng": -92.95214472,
+   "h3": "886d20c419fffff"
+  },
+  {
+   "nombre": "POSTRES",
+   "colonia": "GAVIOTAS SUR SECTOR MONAL",
+   "lat": 17.97029428,
+   "lng": -92.89407577,
+   "h3": "886d20c6d1fffff"
+  },
+  {
+   "nombre": "POSTRES DAIRY QUEEN",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "PREPARACION DE AGUAS NATURALES",
+   "colonia": "GUAYABAL",
+   "lat": 17.97168902,
+   "lng": -92.92873931,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "PREPARACION DE BEBIDAS FRIAS LA POLAR EUROPLAZA",
+   "colonia": "CARRIZAL",
+   "lat": 17.98906373,
+   "lng": -92.96559057,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "PROTEIN CLUB 10K",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99393921,
+   "lng": -92.92668052,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "PUESTO DE JUGOS Y FRUTA PICADA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98004792,
+   "lng": -92.9363607,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "PUESTO LICUADOS Y POZOL",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00423704,
+   "lng": -92.94009546,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "PUNTALITO CAFE",
+   "colonia": "PLAZA VILLA HERMOSA",
+   "lat": 17.96109769,
+   "lng": -92.9504236,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "REFRESQUERIA SIN NOMBRE",
+   "colonia": "CENTRO",
+   "lat": 17.99730544,
+   "lng": -92.92735491,
+   "h3": "886d20c611fffff"
+  },
+  {
+   "nombre": "RESTAURANTE BISTRO CAFE",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00142355,
+   "lng": -92.94381568,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "RUCU EXPERIENCE",
+   "colonia": "GALAXIA",
+   "lat": 17.99893537,
+   "lng": -92.94947696,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "SALUDABLES SC",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99152857,
+   "lng": -92.92398849,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "SANTA CLARA SUCURSAL PLAZA GALERIAS TABASCO",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "SANTA CLARA TIENDA ALTABRISA VILLAHERMOSA II",
+   "colonia": "PLUTARCO ELIAS CALLES",
+   "lat": 17.96775555,
+   "lng": -92.94104179,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "SANTA CLARA TIENDA SC ALTABRISA",
+   "colonia": "PLUTARCO ELIAS CALLES",
+   "lat": 17.96775555,
+   "lng": -92.94104179,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "SANTO PIKETE",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98921202,
+   "lng": -92.94867843,
+   "h3": "886d20c631fffff"
+  },
+  {
+   "nombre": "SEALAND CAFETERIA",
+   "colonia": "GALAXIA",
+   "lat": 17.99825175,
+   "lng": -92.94973578,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "SERVICIO DE PREPARACION DE BEBIDA CALIENTE CASEP",
+   "colonia": "CARRIZAL",
+   "lat": 17.98860572,
+   "lng": -92.96432539,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "SKINNA CAFE",
+   "colonia": "CENTRO",
+   "lat": 17.98697359,
+   "lng": -92.92527273,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "SNANKS",
+   "colonia": "CENTRO",
+   "lat": 17.9892206,
+   "lng": -92.92488178,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "SOCIETY SECRET HAMBURGUER",
+   "colonia": "MAGISTERIAL",
+   "lat": 18.0076477,
+   "lng": -92.92747233,
+   "h3": "886d20c61dfffff"
+  },
+  {
+   "nombre": "SOLE MIO CAFE",
+   "colonia": "REAL DEL SUR",
+   "lat": 17.96705168,
+   "lng": -92.948755,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "SOY MARIO CAFE",
+   "colonia": "ATASTA",
+   "lat": 17.98658551,
+   "lng": -92.95552262,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "SOY MARIO CAFE",
+   "colonia": "NUEVA VILLAHERMOSA",
+   "lat": 17.99206156,
+   "lng": -92.93114111,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "SOY MARIO CAFE",
+   "colonia": "NUEVA VILLAHERMOSA",
+   "lat": 17.99206156,
+   "lng": -92.93114111,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "SPOT",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00220981,
+   "lng": -92.95447046,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "SUPERPAN PANADERIA Y PASTELERIA",
+   "colonia": "CENTRO",
+   "lat": 17.99803,
+   "lng": -92.9160241,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "TAPILAEZ",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.9960625,
+   "lng": -92.93875186,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "TAPIOCA LOUNGE",
+   "colonia": "MULTIOCHENTA",
+   "lat": 18.00420138,
+   "lng": -92.95555424,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "TEA SHOP",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00231033,
+   "lng": -92.94541223,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "THE IO GURT SHOP",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00333729,
+   "lng": -92.95663602,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "TIENDA COOPERATIVA DE LA ESCUELA PRIMARIA MANUEL DE JESUS GARCIA OSORIO TURNO MATUTINO",
+   "colonia": "TAMULTE",
+   "lat": 17.97093549,
+   "lng": -92.95850501,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "TIENDA DE CONSUMO TURNO MATUTINO",
+   "colonia": "ATASTA",
+   "lat": 17.98123231,
+   "lng": -92.95334149,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "TIENDA DE COOPERATIVA ESCUELA JOSE HERNANDEZ LEON",
+   "colonia": "SABINA",
+   "lat": 17.95519535,
+   "lng": -92.94964245,
+   "h3": "886d20c419fffff"
+  },
+  {
+   "nombre": "VENTA DE AGUAS FRESCAS SIN NOMBRE",
+   "colonia": "CARRIZAL",
+   "lat": 17.99222189,
+   "lng": -92.96523339,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "VENTA DE AGUAS FRESCAS ZONA FRIA",
+   "colonia": "VILLA LOS ARCOS",
+   "lat": 17.97562633,
+   "lng": -92.95961671,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "VENTA DE ALIMENTOS Y BEBIDAS SIN NOMBRE",
+   "colonia": "MAGISTERIAL",
+   "lat": 18.00815384,
+   "lng": -92.92539596,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "VENTA DE ANTOJITOS COOPERATIVA DE LA ESCUELA PRIMARIA MIGUEL HIDALGO Y COSTILLA TURNO MATUTINO",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97380345,
+   "lng": -92.99169301,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "VENTA DE ANTOJITOS MARY DENTRO DE LA ESCUELA PRIMARIA FRANCISCO GONZALEZ BOCANEGRA",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97378919,
+   "lng": -92.99170837,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "VENTA DE CAFE SIN NOMBRE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.0245314,
+   "lng": -92.92138946,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "VENTA DE CREPAS Y POSTRES AZUL",
+   "colonia": "CARRIZAL",
+   "lat": 17.99030797,
+   "lng": -92.96789219,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "VENTA DE FRAPES",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.97858687,
+   "lng": -92.91380415,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "VENTA DE FRAPES",
+   "colonia": "VILLA LAS FUENTES",
+   "lat": 17.97053912,
+   "lng": -92.95190732,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "VENTA DE JUGOS MI CHOQUITA",
+   "colonia": "CARRIZAL",
+   "lat": 17.99222189,
+   "lng": -92.96523339,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "VENTA DE LICUADO MEDIA NARANJA",
+   "colonia": "CIUDAD INDUSTRIAL",
+   "lat": 18.02802365,
+   "lng": -92.9079364,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "VENTA DE SNACKS",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01530835,
+   "lng": -92.92259637,
+   "h3": "886d20c657fffff"
+  },
+  {
+   "nombre": "VILLA AL NATURAL",
+   "colonia": "CENTRO",
+   "lat": 17.98797469,
+   "lng": -92.92631464,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "VILLA VAINILLA",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98251731,
+   "lng": -92.91811814,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "ZONA 2D MUNCHIS CAFE Y SNACKS",
+   "colonia": "ESPEJO 2",
+   "lat": 17.99531702,
+   "lng": -92.95597327,
+   "h3": "886d20c635fffff"
+  }
+ ]
+}

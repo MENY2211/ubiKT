@@ -1,0 +1,3278 @@
+{
+ "giro": {
+  "texto": "papelería",
+  "codigo_act": "465311",
+  "nombre_act": "Comercio al por menor de artículos de papelería"
+ },
+ "ciudad": "Villahermosa, Tabasco",
+ "hexagonos": [
+  {
+   "h3": "886d20890dfffff",
+   "poblacion": 1020,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.224
+  },
+  {
+   "h3": "886d208921fffff",
+   "poblacion": 2396,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.132
+  },
+  {
+   "h3": "886d208923fffff",
+   "poblacion": 1878,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.413
+  },
+  {
+   "h3": "886d208925fffff",
+   "poblacion": 1676,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.368
+  },
+  {
+   "h3": "886d208927fffff",
+   "poblacion": 4880,
+   "competidores": 8,
+   "marginacion": "Medio",
+   "puntuacion": 0.119
+  },
+  {
+   "h3": "886d208929fffff",
+   "poblacion": 8477,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.266
+  },
+  {
+   "h3": "886d20892bfffff",
+   "poblacion": 1518,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.167
+  },
+  {
+   "h3": "886d20892dfffff",
+   "poblacion": 2751,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.302
+  },
+  {
+   "h3": "886d20893dfffff",
+   "poblacion": 43,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.009
+  },
+  {
+   "h3": "886d208961fffff",
+   "poblacion": 7297,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.229
+  },
+  {
+   "h3": "886d208963fffff",
+   "poblacion": 9117,
+   "competidores": 9,
+   "marginacion": "Medio",
+   "puntuacion": 0.2
+  },
+  {
+   "h3": "886d208965fffff",
+   "poblacion": 1641,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.361
+  },
+  {
+   "h3": "886d208967fffff",
+   "poblacion": 6989,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.256
+  },
+  {
+   "h3": "886d208969fffff",
+   "poblacion": 2617,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.575
+  },
+  {
+   "h3": "886d20896bfffff",
+   "poblacion": 3188,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.7
+  },
+  {
+   "h3": "886d20896dfffff",
+   "poblacion": 1260,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.138
+  },
+  {
+   "h3": "886d20c409fffff",
+   "poblacion": 3680,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.162
+  },
+  {
+   "h3": "886d20c40bfffff",
+   "poblacion": 995,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.073
+  },
+  {
+   "h3": "886d20c40dfffff",
+   "poblacion": 2633,
+   "competidores": 2,
+   "marginacion": "Medio",
+   "puntuacion": 0.193
+  },
+  {
+   "h3": "886d20c411fffff",
+   "poblacion": 684,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.15
+  },
+  {
+   "h3": "886d20c413fffff",
+   "poblacion": 274,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.06
+  },
+  {
+   "h3": "886d20c415fffff",
+   "poblacion": 59,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.006
+  },
+  {
+   "h3": "886d20c419fffff",
+   "poblacion": 1381,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.101
+  },
+  {
+   "h3": "886d20c41bfffff",
+   "poblacion": 803,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.088
+  },
+  {
+   "h3": "886d20c41dfffff",
+   "poblacion": 821,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.09
+  },
+  {
+   "h3": "886d20c429fffff",
+   "poblacion": 893,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.196
+  },
+  {
+   "h3": "886d20c42dfffff",
+   "poblacion": 2804,
+   "competidores": 4,
+   "marginacion": "Medio",
+   "puntuacion": 0.123
+  },
+  {
+   "h3": "886d20c441fffff",
+   "poblacion": 2614,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.191
+  },
+  {
+   "h3": "886d20c443fffff",
+   "poblacion": 7340,
+   "competidores": 11,
+   "marginacion": "Bajo",
+   "puntuacion": 0.134
+  },
+  {
+   "h3": "886d20c445fffff",
+   "poblacion": 797,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.175
+  },
+  {
+   "h3": "886d20c447fffff",
+   "poblacion": 4770,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.262
+  },
+  {
+   "h3": "886d20c449fffff",
+   "poblacion": 2799,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.154
+  },
+  {
+   "h3": "886d20c44bfffff",
+   "poblacion": 4437,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.487
+  },
+  {
+   "h3": "886d20c451fffff",
+   "poblacion": 8430,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.265
+  },
+  {
+   "h3": "886d20c453fffff",
+   "poblacion": 2976,
+   "competidores": 3,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.163
+  },
+  {
+   "h3": "886d20c455fffff",
+   "poblacion": 8894,
+   "competidores": 10,
+   "marginacion": "Bajo",
+   "puntuacion": 0.178
+  },
+  {
+   "h3": "886d20c457fffff",
+   "poblacion": 4552,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 1.0
+  },
+  {
+   "h3": "886d20c459fffff",
+   "poblacion": 5877,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.258
+  },
+  {
+   "h3": "886d20c45bfffff",
+   "poblacion": 2442,
+   "competidores": 3,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.134
+  },
+  {
+   "h3": "886d20c45dfffff",
+   "poblacion": 10182,
+   "competidores": 11,
+   "marginacion": "Bajo",
+   "puntuacion": 0.186
+  },
+  {
+   "h3": "886d20c461fffff",
+   "poblacion": 1461,
+   "competidores": 4,
+   "marginacion": "Medio",
+   "puntuacion": 0.064
+  },
+  {
+   "h3": "886d20c463fffff",
+   "poblacion": 3015,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.221
+  },
+  {
+   "h3": "886d20c467fffff",
+   "poblacion": 2349,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.103
+  },
+  {
+   "h3": "886d20c469fffff",
+   "poblacion": 68,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.007
+  },
+  {
+   "h3": "886d20c46bfffff",
+   "poblacion": 4636,
+   "competidores": 10,
+   "marginacion": "Medio",
+   "puntuacion": 0.093
+  },
+  {
+   "h3": "886d20c4cdfffff",
+   "poblacion": 215,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.047
+  },
+  {
+   "h3": "886d20c519fffff",
+   "poblacion": 760,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.167
+  },
+  {
+   "h3": "886d20c551fffff",
+   "poblacion": 170,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.019
+  },
+  {
+   "h3": "886d20c553fffff",
+   "poblacion": 1529,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.168
+  },
+  {
+   "h3": "886d20c557fffff",
+   "poblacion": 6072,
+   "competidores": 6,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.191
+  },
+  {
+   "h3": "886d20c55bfffff",
+   "poblacion": 128,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.014
+  },
+  {
+   "h3": "886d20c601fffff",
+   "poblacion": 1906,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.209
+  },
+  {
+   "h3": "886d20c603fffff",
+   "poblacion": 3251,
+   "competidores": 5,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.119
+  },
+  {
+   "h3": "886d20c605fffff",
+   "poblacion": 1738,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.382
+  },
+  {
+   "h3": "886d20c607fffff",
+   "poblacion": 1526,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.335
+  },
+  {
+   "h3": "886d20c609fffff",
+   "poblacion": 1291,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.284
+  },
+  {
+   "h3": "886d20c60bfffff",
+   "poblacion": 2230,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.163
+  },
+  {
+   "h3": "886d20c60dfffff",
+   "poblacion": 613,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.135
+  },
+  {
+   "h3": "886d20c611fffff",
+   "poblacion": 1946,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.214
+  },
+  {
+   "h3": "886d20c613fffff",
+   "poblacion": 5774,
+   "competidores": 10,
+   "marginacion": "Bajo",
+   "puntuacion": 0.115
+  },
+  {
+   "h3": "886d20c615fffff",
+   "poblacion": 2307,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.507
+  },
+  {
+   "h3": "886d20c617fffff",
+   "poblacion": 5946,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.187
+  },
+  {
+   "h3": "886d20c619fffff",
+   "poblacion": 1758,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.097
+  },
+  {
+   "h3": "886d20c61bfffff",
+   "poblacion": 1639,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.09
+  },
+  {
+   "h3": "886d20c61dfffff",
+   "poblacion": 1582,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.348
+  },
+  {
+   "h3": "886d20c621fffff",
+   "poblacion": 4,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.001
+  },
+  {
+   "h3": "886d20c623fffff",
+   "poblacion": 1126,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.247
+  },
+  {
+   "h3": "886d20c627fffff",
+   "poblacion": 0,
+   "competidores": 2,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c629fffff",
+   "poblacion": 0,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c62bfffff",
+   "poblacion": 307,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.034
+  },
+  {
+   "h3": "886d20c631fffff",
+   "poblacion": 3392,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.745
+  },
+  {
+   "h3": "886d20c633fffff",
+   "poblacion": 3685,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.27
+  },
+  {
+   "h3": "886d20c635fffff",
+   "poblacion": 5720,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.18
+  },
+  {
+   "h3": "886d20c637fffff",
+   "poblacion": 6236,
+   "competidores": 7,
+   "marginacion": "Bajo",
+   "puntuacion": 0.171
+  },
+  {
+   "h3": "886d20c639fffff",
+   "poblacion": 2520,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.277
+  },
+  {
+   "h3": "886d20c63bfffff",
+   "poblacion": 5253,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.192
+  },
+  {
+   "h3": "886d20c63dfffff",
+   "poblacion": 4551,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.5
+  },
+  {
+   "h3": "886d20c641fffff",
+   "poblacion": 331,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.073
+  },
+  {
+   "h3": "886d20c643fffff",
+   "poblacion": 1416,
+   "competidores": 2,
+   "marginacion": "Medio",
+   "puntuacion": 0.104
+  },
+  {
+   "h3": "886d20c647fffff",
+   "poblacion": 422,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.093
+  },
+  {
+   "h3": "886d20c651fffff",
+   "poblacion": 5361,
+   "competidores": 8,
+   "marginacion": "Bajo",
+   "puntuacion": 0.131
+  },
+  {
+   "h3": "886d20c653fffff",
+   "poblacion": 4372,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.24
+  },
+  {
+   "h3": "886d20c655fffff",
+   "poblacion": 2811,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.206
+  },
+  {
+   "h3": "886d20c657fffff",
+   "poblacion": 4261,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.468
+  },
+  {
+   "h3": "886d20c659fffff",
+   "poblacion": 1397,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.077
+  },
+  {
+   "h3": "886d20c65bfffff",
+   "poblacion": 4427,
+   "competidores": 4,
+   "marginacion": "Medio",
+   "puntuacion": 0.195
+  },
+  {
+   "h3": "886d20c65dfffff",
+   "poblacion": 422,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.046
+  },
+  {
+   "h3": "886d20c663fffff",
+   "poblacion": 58,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.013
+  },
+  {
+   "h3": "886d20c681fffff",
+   "poblacion": 2232,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.245
+  },
+  {
+   "h3": "886d20c685fffff",
+   "poblacion": 299,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.066
+  },
+  {
+   "h3": "886d20c689fffff",
+   "poblacion": 7982,
+   "competidores": 12,
+   "marginacion": "Medio",
+   "puntuacion": 0.135
+  },
+  {
+   "h3": "886d20c68bfffff",
+   "poblacion": 3509,
+   "competidores": 5,
+   "marginacion": "Medio",
+   "puntuacion": 0.128
+  },
+  {
+   "h3": "886d20c68dfffff",
+   "poblacion": 2348,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.258
+  },
+  {
+   "h3": "886d20c69dfffff",
+   "poblacion": 689,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.151
+  },
+  {
+   "h3": "886d20c6a1fffff",
+   "poblacion": 1222,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.269
+  },
+  {
+   "h3": "886d20c6a5fffff",
+   "poblacion": 2862,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.629
+  },
+  {
+   "h3": "886d20c6a7fffff",
+   "poblacion": 200,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.044
+  },
+  {
+   "h3": "886d20c6a9fffff",
+   "poblacion": 982,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.216
+  },
+  {
+   "h3": "886d20c6abfffff",
+   "poblacion": 156,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.034
+  },
+  {
+   "h3": "886d20c6adfffff",
+   "poblacion": 1090,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.239
+  },
+  {
+   "h3": "886d20c6c1fffff",
+   "poblacion": 3147,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.346
+  },
+  {
+   "h3": "886d20c6c3fffff",
+   "poblacion": 4405,
+   "competidores": 6,
+   "marginacion": "Medio",
+   "puntuacion": 0.138
+  },
+  {
+   "h3": "886d20c6c5fffff",
+   "poblacion": 4858,
+   "competidores": 9,
+   "marginacion": "Bajo",
+   "puntuacion": 0.107
+  },
+  {
+   "h3": "886d20c6c7fffff",
+   "poblacion": 10438,
+   "competidores": 24,
+   "marginacion": "Bajo",
+   "puntuacion": 0.092
+  },
+  {
+   "h3": "886d20c6c9fffff",
+   "poblacion": 4210,
+   "competidores": 3,
+   "marginacion": "Medio",
+   "puntuacion": 0.231
+  },
+  {
+   "h3": "886d20c6cdfffff",
+   "poblacion": 6322,
+   "competidores": 16,
+   "marginacion": "Bajo",
+   "puntuacion": 0.082
+  },
+  {
+   "h3": "886d20c6d1fffff",
+   "poblacion": 237,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.052
+  },
+  {
+   "h3": "886d20c6d5fffff",
+   "poblacion": 1825,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.401
+  },
+  {
+   "h3": "886d20c6d7fffff",
+   "poblacion": 1185,
+   "competidores": 2,
+   "marginacion": "Alto",
+   "puntuacion": 0.087
+  },
+  {
+   "h3": "886d20c6e1fffff",
+   "poblacion": 6154,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.225
+  },
+  {
+   "h3": "886d20c6e3fffff",
+   "poblacion": 3276,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.18
+  },
+  {
+   "h3": "886d20c6e5fffff",
+   "poblacion": 4158,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.228
+  },
+  {
+   "h3": "886d20c6e7fffff",
+   "poblacion": 3233,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.178
+  },
+  {
+   "h3": "886d20c6e9fffff",
+   "poblacion": 8231,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.362
+  },
+  {
+   "h3": "886d20c6ebfffff",
+   "poblacion": 7502,
+   "competidores": 10,
+   "marginacion": "Bajo",
+   "puntuacion": 0.15
+  },
+  {
+   "h3": "886d20c6edfffff",
+   "poblacion": 7719,
+   "competidores": 11,
+   "marginacion": "Bajo",
+   "puntuacion": 0.141
+  },
+  {
+   "h3": "886d20d497fffff",
+   "poblacion": 16,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.003
+  },
+  {
+   "h3": "886d20d4b3fffff",
+   "poblacion": 237,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.052
+  },
+  {
+   "h3": "886d20d4bbfffff",
+   "poblacion": 2,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.0
+  }
+ ],
+ "top5": [
+  {
+   "h3": "886d20c457fffff",
+   "lat": 17.962323,
+   "lng": -92.95697,
+   "explicacion": "4,552 habitantes y 0 papelerías en la zona. Nivel de marginación: Bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c631fffff",
+   "lat": 17.992897,
+   "lng": -92.94862,
+   "explicacion": "3,392 habitantes y 0 papelerías en la zona. Nivel de marginación: Bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20896bfffff",
+   "lat": 18.033395,
+   "lng": -92.891146,
+   "explicacion": "3,188 habitantes y 0 papelerías en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c6a5fffff",
+   "lat": 17.955447,
+   "lng": -92.943384,
+   "explicacion": "2,862 habitantes y 0 papelerías en la zona. Nivel de marginación: Muy bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d208969fffff",
+   "lat": 18.040713,
+   "lng": -92.895773,
+   "explicacion": "2,617 habitantes y 0 papelerías en la zona. Nivel de marginación: Muy bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  }
+ ],
+ "competidores": [
+  {
+   "nombre": "832-VILLAHERMOSA",
+   "colonia": "MIGUEL HIDALGO SEGUNDA SECCION",
+   "lat": 17.98431547,
+   "lng": -92.96979569,
+   "h3": "886d20c441fffff"
+  },
+  {
+   "nombre": "ABARROTES PINGO",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.96129251,
+   "lng": -93.0060261,
+   "h3": "886d20c42dfffff"
+  },
+  {
+   "nombre": "ARTICULOS DE FIESTA FOAMY KIDS",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98250517,
+   "lng": -92.91808131,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "ARTICULOS DE PAPELERIA",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.95697484,
+   "lng": -93.01543514,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "CIBER COPIAS",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97966317,
+   "lng": -92.98474649,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "CIBER COPIAS INA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01262774,
+   "lng": -92.9224713,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "CIBER HELLS",
+   "colonia": "LA MANGA 2",
+   "lat": 18.00081788,
+   "lng": -92.90836375,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "CIBER IKER",
+   "colonia": "PROGRESIVO CIUDAD INDUSTRIAL",
+   "lat": 18.02561226,
+   "lng": -92.90036107,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "CIBER ONE",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.9759647,
+   "lng": -92.90712733,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "CIBER ONE",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.9812065,
+   "lng": -92.91738945,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "CIBER PAPELERIA MI LUPITA",
+   "colonia": "ANACLETO CANABAL 1RA SECCION",
+   "lat": 17.98067015,
+   "lng": -92.98734964,
+   "h3": "886d20c469fffff"
+  },
+  {
+   "nombre": "CIBER PC",
+   "colonia": "CARLOS A MADRAZO",
+   "lat": 17.97679266,
+   "lng": -92.98595062,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "CIBER PC SERVER",
+   "colonia": "LA MANGA 2",
+   "lat": 17.99996261,
+   "lng": -92.90772441,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "CIBER TURNO ON",
+   "colonia": "CENTRO",
+   "lat": 17.99594531,
+   "lng": -92.91738094,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "CIBER Y PAPELERIA AMAYA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02332341,
+   "lng": -92.91423936,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "CIBER Y PAPELERIA YAEL",
+   "colonia": "ANACLETO CANABAL 1RA SECCION",
+   "lat": 17.97482501,
+   "lng": -92.99437233,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "COMERCIAL MAXX TONER",
+   "colonia": "LA MANGA II",
+   "lat": 18.00123254,
+   "lng": -92.90965315,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "COMERCIALIZADORA PAPELERA LA OFICINA",
+   "colonia": "CENTRO",
+   "lat": 17.99555582,
+   "lng": -92.92445198,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "COMERCIALIZADORA Y SERVICIOS THIAGO",
+   "colonia": "LA CEIBA",
+   "lat": 17.97400161,
+   "lng": -92.94342213,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "COMERCIO AL POR MENOR DE ARTÍCULOS DE PAPELERÍA SIN NOMBRE",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.97785258,
+   "lng": -92.91424144,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97042659,
+   "lng": -92.97186561,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS AV MEXICO I",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97183808,
+   "lng": -92.94826618,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS AV MEXICO II",
+   "colonia": "REAL DEL SUR",
+   "lat": 17.97182564,
+   "lng": -92.94826794,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS CONSTITUCION",
+   "colonia": "CENTRO",
+   "lat": 17.99703757,
+   "lng": -92.91347229,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS INDECO",
+   "colonia": "INDECO",
+   "lat": 18.02485005,
+   "lng": -92.90631443,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS LAGUNAS",
+   "colonia": "LAGUNAS",
+   "lat": 18.03876674,
+   "lng": -92.90083877,
+   "h3": "886d20896dfffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS MADERO",
+   "colonia": "CENTRO",
+   "lat": 17.99345359,
+   "lng": -92.91654719,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS MENDEZ",
+   "colonia": "CENTRO",
+   "lat": 17.99304299,
+   "lng": -92.91843555,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS MINA",
+   "colonia": "CENTRO",
+   "lat": 17.99644424,
+   "lng": -92.92120312,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS PETROLERA",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00749584,
+   "lng": -92.94064033,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS PLAZA LA FUENTE",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.9844276,
+   "lng": -92.94666352,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS PLAZA LAS FLORES",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01597218,
+   "lng": -92.92092963,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS RELOJ 3 CARAS",
+   "colonia": "REFORMA",
+   "lat": 17.98605079,
+   "lng": -92.93002572,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS RIO VIEJO",
+   "colonia": "RIO VIEJO 1RA SECCION",
+   "lat": 17.97967737,
+   "lng": -92.98230164,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS TAMULTE",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97072854,
+   "lng": -92.95760615,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS TIANGUIS",
+   "colonia": "CENTRO",
+   "lat": 18.00044489,
+   "lng": -92.92527331,
+   "h3": "886d20c611fffff"
+  },
+  {
+   "nombre": "COMPUCOPIAS ZARAGOZA",
+   "colonia": "CENTRO",
+   "lat": 17.99117045,
+   "lng": -92.91840277,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "COPI CLICK",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98327484,
+   "lng": -92.93616827,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "COPIAS IMPRESIONES PAPELERIA",
+   "colonia": "ESPEJO 1",
+   "lat": 17.99313111,
+   "lng": -92.95462039,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "COPY MX",
+   "colonia": "LINDAVISTA",
+   "lat": 17.99061658,
+   "lng": -92.94351172,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "COPY PLUS",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.9742019,
+   "lng": -92.97924116,
+   "h3": "886d20c447fffff"
+  },
+  {
+   "nombre": "COPY TONER Y TINTAS",
+   "colonia": "REFORMA",
+   "lat": 17.97861379,
+   "lng": -92.92975766,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "DIDACTICOS DE TABASCO",
+   "colonia": "CENTRO",
+   "lat": 17.9946649,
+   "lng": -92.91415894,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "EDUCATODO",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98344247,
+   "lng": -92.93376406,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "EDUCATODO",
+   "colonia": "CENTRO",
+   "lat": 17.99608763,
+   "lng": -92.92106326,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "ESTACION EXPRESS",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98545952,
+   "lng": -92.93645381,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "FARMACIA LA GUADALUPANA",
+   "colonia": "NINGUNO",
+   "lat": 17.97384347,
+   "lng": -92.93074401,
+   "h3": "886d20c6e7fffff"
+  },
+  {
+   "nombre": "GRUPO G INSUMOS",
+   "colonia": "CENTRO",
+   "lat": 17.9963698,
+   "lng": -92.92036334,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "INTERNET Y PAPELERIA JH",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.9769959,
+   "lng": -92.91392176,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "INTERNET Y PAPELERIA JH",
+   "colonia": "GAVIOTAS SUR EXPLANADA",
+   "lat": 17.98071121,
+   "lng": -92.91144054,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "LAS COPIAS DE LA NORMAL",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98668304,
+   "lng": -92.93702207,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "LIBRERIA Y PAPELERIA EL AMANECEDER",
+   "colonia": "TAMULTE",
+   "lat": 17.97073612,
+   "lng": -92.95841928,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "LICHOS IMPRESIONES",
+   "colonia": "ATASTA",
+   "lat": 17.98243828,
+   "lng": -92.95089833,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "LINK PAPELERIA",
+   "colonia": "CENTRO",
+   "lat": 17.99576014,
+   "lng": -92.91675838,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "MERCERIA SIN NOMBRE",
+   "colonia": "JOSE NARCISO ROVIROSA",
+   "lat": 17.98996426,
+   "lng": -92.93577961,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "MG PAPELERIA",
+   "colonia": "EMILIANO ZAPATA",
+   "lat": 17.99930011,
+   "lng": -92.96872968,
+   "h3": "886d20c627fffff"
+  },
+  {
+   "nombre": "MINI PAPELERIA",
+   "colonia": "ATASTA",
+   "lat": 17.98240433,
+   "lng": -92.95869892,
+   "h3": "886d20c44bfffff"
+  },
+  {
+   "nombre": "MINI PAPELERIA",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97624567,
+   "lng": -92.91636697,
+   "h3": "886d20c68dfffff"
+  },
+  {
+   "nombre": "MINI PAPELERIA",
+   "colonia": "GAVIOTAS SUR SECTOR MONAL",
+   "lat": 17.96694997,
+   "lng": -92.8983357,
+   "h3": "886d20c6d7fffff"
+  },
+  {
+   "nombre": "MINI PAPELERIA BONNY",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97992344,
+   "lng": -92.91044825,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "MINI PAPELERIA EMMANUEL",
+   "colonia": "EMILIANO ZAPATA",
+   "lat": 18.00666736,
+   "lng": -92.9583861,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "MINI PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.97028695,
+   "lng": -92.90963072,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "MINIPAPELERIA",
+   "colonia": "JOSE MARIA PINO SUAREZ TIERRA COLORADA III ETAPA",
+   "lat": 18.0317716,
+   "lng": -92.93229689,
+   "h3": "886d20c643fffff"
+  },
+  {
+   "nombre": "MINIPAPELERIA SIN NOMBRE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02429039,
+   "lng": -92.92330138,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "MISCELANIA",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97692119,
+   "lng": -92.91808238,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "NOVEDADES EL JORDAN",
+   "colonia": "CENTRO",
+   "lat": 17.98781027,
+   "lng": -92.91869978,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "NOVEDADES MACHES Y REGALOS",
+   "colonia": "ATASTA",
+   "lat": 17.98468114,
+   "lng": -92.95081263,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "NOVEDADES Y PAPELERIA",
+   "colonia": "GUAYABAL",
+   "lat": 17.97603616,
+   "lng": -92.92358488,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "NOVEDADES Y PAPELERIA",
+   "colonia": "SANTA ELENA",
+   "lat": 17.97036407,
+   "lng": -92.99207969,
+   "h3": "886d20c463fffff"
+  },
+  {
+   "nombre": "NOVEDADES Y TECNOLOGIA ARMAJEDON",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98407431,
+   "lng": -92.91619521,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "OFFICE DEPOT DE MEXICO 404 VILLAHERMOSA",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99629744,
+   "lng": -92.94182075,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "OFFICE DEPOT DE MEXICO 415 VILLAHERMOSA II",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97809725,
+   "lng": -92.93889663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "OFFICE MAX 149",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99762362,
+   "lng": -92.94180238,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "OFFICIS EXPRES",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.99415666,
+   "lng": -92.93383536,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "OFIX 30 VILLAHERMOSA",
+   "colonia": "NUEVA VILLAHERMOSA",
+   "lat": 17.99556311,
+   "lng": -92.92803062,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "OFIX 31 PERIPLAZA",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.96846756,
+   "lng": -92.94760626,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "PAPEL Y TINTA REPRESENTACIONES Y VENTAS",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97462969,
+   "lng": -92.95657965,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERA",
+   "colonia": "SABINA",
+   "lat": 17.94983789,
+   "lng": -92.94610962,
+   "h3": "886d20c41bfffff"
+  },
+  {
+   "nombre": "PAPELERA CLASE",
+   "colonia": "INDEC0",
+   "lat": 18.02556611,
+   "lng": -92.89809128,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERA WALIT",
+   "colonia": "ROBERTO MADRAZO",
+   "lat": 18.02709334,
+   "lng": -92.89736645,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERA Y NOVEDADES ANITA",
+   "colonia": "INDECO",
+   "lat": 18.01835065,
+   "lng": -92.89984098,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "PAPELERIA",
+   "colonia": "COMPUERTA",
+   "lat": 18.01883629,
+   "lng": -92.93495899,
+   "h3": "886d20c60bfffff"
+  },
+  {
+   "nombre": "PAPELERIA",
+   "colonia": "ISLAS DEL MUNDO",
+   "lat": 17.97349358,
+   "lng": -92.98350729,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA",
+   "colonia": "ANACLETO CANABAL 2A SECCION",
+   "lat": 17.96747958,
+   "lng": -93.00912221,
+   "h3": "886d20c55bfffff"
+  },
+  {
+   "nombre": "PAPELERIA",
+   "colonia": "PEDRO C COLORADO",
+   "lat": 17.95750269,
+   "lng": -92.94950231,
+   "h3": "886d20c419fffff"
+  },
+  {
+   "nombre": "PAPELERIA ADRI",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00196664,
+   "lng": -92.91237578,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "PAPELERIA AJELET",
+   "colonia": "COMPUERTA",
+   "lat": 18.01950101,
+   "lng": -92.93312355,
+   "h3": "886d20c60bfffff"
+  },
+  {
+   "nombre": "PAPELERIA ALBAMA",
+   "colonia": "CENTRO",
+   "lat": 17.99432634,
+   "lng": -92.91574892,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA ALBERSA",
+   "colonia": "CENTRO",
+   "lat": 17.99683902,
+   "lng": -92.91626904,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA ANGELES",
+   "colonia": "LINDA VISTA",
+   "lat": 17.99117525,
+   "lng": -92.94130354,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "PAPELERIA ANIME DIGITAL",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.97938703,
+   "lng": -92.9153707,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA ANITA",
+   "colonia": "FRANCISCO VILLA",
+   "lat": 18.02739349,
+   "lng": -92.89250429,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERIA ANITA",
+   "colonia": "LA MANGA II",
+   "lat": 17.99895198,
+   "lng": -92.91075771,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "PAPELERIA ARCOIRIS",
+   "colonia": "INDECO",
+   "lat": 18.01959915,
+   "lng": -92.90016575,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "PAPELERIA ARCOS",
+   "colonia": "ANACLETO CANABAL 1ERA SECCION",
+   "lat": 17.97139468,
+   "lng": -92.99823122,
+   "h3": "886d20c467fffff"
+  },
+  {
+   "nombre": "PAPELERIA ARJISA",
+   "colonia": "MAYITO",
+   "lat": 17.98484595,
+   "lng": -92.92627856,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "PAPELERIA ARTE Y PAPEL",
+   "colonia": "INDECO",
+   "lat": 18.01938021,
+   "lng": -92.89972658,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "PAPELERIA ARTHUR",
+   "colonia": "BLANCAS MARIPOSAS",
+   "lat": 17.95872765,
+   "lng": -92.94759641,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "PAPELERIA BAMBU",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00817475,
+   "lng": -92.90090078,
+   "h3": "886d208921fffff"
+  },
+  {
+   "nombre": "PAPELERIA BARQUITO DE PAPEL",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97766382,
+   "lng": -92.91091273,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA BARRUETA",
+   "colonia": "GAVIOTAS SUR SECTOR EXPLANADA",
+   "lat": 17.98366739,
+   "lng": -92.91112807,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA BETY",
+   "colonia": "FRANCISCO VILLA",
+   "lat": 18.02673943,
+   "lng": -92.89282359,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERIA BUENAVISTA",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.95646074,
+   "lng": -93.01977451,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "PAPELERIA BUENAVISTA",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.95783026,
+   "lng": -93.01598402,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "PAPELERIA CASA ROCA",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.96335358,
+   "lng": -93.00072815,
+   "h3": "886d20c42dfffff"
+  },
+  {
+   "nombre": "PAPELERIA CASTILLO",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA CESE",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.97763282,
+   "lng": -92.95938391,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA CESE",
+   "colonia": "IXTACOMITAN",
+   "lat": 17.96053717,
+   "lng": -92.9644865,
+   "h3": "886d20c40bfffff"
+  },
+  {
+   "nombre": "PAPELERIA CHELY",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.98158879,
+   "lng": -92.95806142,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA CHIKY",
+   "colonia": "CASA BLANCA 2DA SECC",
+   "lat": 18.00943429,
+   "lng": -92.90412602,
+   "h3": "886d208921fffff"
+  },
+  {
+   "nombre": "PAPELERIA CIBER",
+   "colonia": "MIGUEL HIDALGO SEGUNDA SECCION",
+   "lat": 17.97888308,
+   "lng": -92.97519941,
+   "h3": "886d20c447fffff"
+  },
+  {
+   "nombre": "PAPELERIA CLAUDIA",
+   "colonia": "CARLOS A MADRAZO",
+   "lat": 17.97472531,
+   "lng": -92.98567676,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA CLEIROS",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.97134825,
+   "lng": -92.90869758,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA COBACH PLANTEL 30",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.98158401,
+   "lng": -92.91688142,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA COLORES",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02139347,
+   "lng": -92.91936685,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA COLORS",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98068361,
+   "lng": -92.91755963,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA CON CIBER TAMULTE",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97269457,
+   "lng": -92.95808639,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA CONCHITA",
+   "colonia": "GAVIOTAS SUR MONAL 1RA",
+   "lat": 17.97203492,
+   "lng": -92.90370599,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA COPIA SCANEA IMPRIME",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00072588,
+   "lng": -92.91708225,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "PAPELERIA COPIAS Y NOVEDADES EDEROS",
+   "colonia": "CARRIZAL",
+   "lat": 17.99136328,
+   "lng": -92.96074676,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "PAPELERIA CORAM",
+   "colonia": "TAMULTE",
+   "lat": 17.96821047,
+   "lng": -92.96254901,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA CRAYOLA",
+   "colonia": "PALMITAS",
+   "lat": 17.97994754,
+   "lng": -92.95434893,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA CREACIONES",
+   "colonia": "LA MANGA III",
+   "lat": 17.99422591,
+   "lng": -92.90712616,
+   "h3": "886d20c6c9fffff"
+  },
+  {
+   "nombre": "PAPELERIA CREATIVA",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.97750788,
+   "lng": -92.95940667,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA CRISTAL",
+   "colonia": "Y SAENZ",
+   "lat": 17.9865353,
+   "lng": -92.93526791,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "PAPELERIA CRISTO",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9712154,
+   "lng": -92.95735591,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA DANNA",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.97487402,
+   "lng": -92.90965042,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA DANY",
+   "colonia": "PROGRESIVO CIUDAD INDUSTRIAL",
+   "lat": 18.02095993,
+   "lng": -92.89802202,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "PAPELERIA DEL AHORRO TAMULTE",
+   "colonia": "TAMULTE",
+   "lat": 17.96971989,
+   "lng": -92.95840226,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA DEL AHORRO VILLA TDA 1",
+   "colonia": "CENTRO",
+   "lat": 17.9952912,
+   "lng": -92.91408778,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA DEYSI",
+   "colonia": "ESPEJO 1",
+   "lat": 17.98996045,
+   "lng": -92.95737436,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "PAPELERIA DIAMANTE",
+   "colonia": "GAVIOTAS SUR SECTOR COQUITOS",
+   "lat": 17.96523861,
+   "lng": -92.90273078,
+   "h3": "886d20c68bfffff"
+  },
+  {
+   "nombre": "PAPELERIA DIOS ES AMOR",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.98104084,
+   "lng": -92.90814911,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA DIOS PROVEERA",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.95688483,
+   "lng": -93.00207997,
+   "h3": "886d20c42dfffff"
+  },
+  {
+   "nombre": "PAPELERIA DIVINA PROVIDENCIA",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.95571374,
+   "lng": -93.01771973,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "PAPELERIA DON GOYITO",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.96013215,
+   "lng": -93.00042676,
+   "h3": "886d20c42dfffff"
+  },
+  {
+   "nombre": "PAPELERIA DON TIRO",
+   "colonia": "CARRIZAL",
+   "lat": 18.01530105,
+   "lng": -92.9471334,
+   "h3": "886d20c601fffff"
+  },
+  {
+   "nombre": "PAPELERIA E IMPRESIONES",
+   "colonia": "ESPEJO 1",
+   "lat": 17.9913522,
+   "lng": -92.95460129,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "PAPELERIA E INTERNET LA RED",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97659336,
+   "lng": -92.9093269,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL ARCA DE NOE",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97620397,
+   "lng": -92.91328207,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL ESCRITORIO",
+   "colonia": "CENTRO",
+   "lat": 17.99373358,
+   "lng": -92.91466057,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA EL GRAN PAPEL",
+   "colonia": "ANACLETO CANABAL 2A SECCION",
+   "lat": 17.9640476,
+   "lng": -93.0176964,
+   "h3": "886d20c551fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL JAGUAR",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.0239854,
+   "lng": -92.92260863,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL LAPIZ ROJO",
+   "colonia": "ARBOLEDAS",
+   "lat": 17.99501534,
+   "lng": -92.92157691,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL MAESTRO",
+   "colonia": "PUNTA BRAVA",
+   "lat": 17.96957344,
+   "lng": -92.9674228,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL NARANJO",
+   "colonia": "PROGRESIVO CIUDAD INDUSTRIAL",
+   "lat": 18.02335011,
+   "lng": -92.89952516,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL PELOTERO",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA EL REY LEON",
+   "colonia": "PLAZA VILLAHERMOSA",
+   "lat": 17.96407604,
+   "lng": -92.94928581,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "PAPELERIA EL SEÑOR DE LOS ARILLOS",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01263465,
+   "lng": -92.92243301,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "PAPELERIA EMANUEL",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97456566,
+   "lng": -92.96620022,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA EMANUEL",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.9770852,
+   "lng": -92.91472882,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA ESCOLAR",
+   "colonia": "LAGUNAS I",
+   "lat": 18.0362781,
+   "lng": -92.89807493,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "PAPELERIA ESCUINCLES",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.96084997,
+   "lng": -93.0160783,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "PAPELERIA ESNAYSEL",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97867956,
+   "lng": -92.910134,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA FANNY",
+   "colonia": "ESPEJO 2",
+   "lat": 17.99680533,
+   "lng": -92.95543809,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "PAPELERIA FANY",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02754605,
+   "lng": -92.91743485,
+   "h3": "886d20c659fffff"
+  },
+  {
+   "nombre": "PAPELERIA FATIMA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02869426,
+   "lng": -92.92924504,
+   "h3": "886d20c65dfffff"
+  },
+  {
+   "nombre": "PAPELERIA FATIMA",
+   "colonia": "CENTRO",
+   "lat": 17.98853861,
+   "lng": -92.92011762,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "PAPELERIA FOTOCOPIADO CESE",
+   "colonia": "GUADALUPE BORJA",
+   "lat": 17.97428654,
+   "lng": -92.96517983,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA GANDHI",
+   "colonia": "REFORMA",
+   "lat": 17.97957059,
+   "lng": -92.92954875,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "PAPELERIA GEMINIS",
+   "colonia": "ROBERTO MADRAZ0",
+   "lat": 18.03106933,
+   "lng": -92.90063601,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "PAPELERIA GOMY",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.96937781,
+   "lng": -92.99588222,
+   "h3": "886d20c467fffff"
+  },
+  {
+   "nombre": "PAPELERIA GRIJALVA",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98244454,
+   "lng": -92.91914076,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA GUZMAN",
+   "colonia": "GAVIOTAS SUR SECTOR EXPLANADA",
+   "lat": 17.97808138,
+   "lng": -92.91169564,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA HERNANDEZ JIMENEZ",
+   "colonia": "ISLAS DEL MUNDO",
+   "lat": 17.97512616,
+   "lng": -92.98013155,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA JANET",
+   "colonia": "GAVIOTAS SUR SECTOR EXPLANADA",
+   "lat": 17.97957598,
+   "lng": -92.9126311,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA JAVI",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98063663,
+   "lng": -92.91694797,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA JEHOVA ES MI PASTOR",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.97266757,
+   "lng": -92.90673878,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA JEIR",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.97351261,
+   "lng": -92.90581358,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA JERUSALEN",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97408623,
+   "lng": -92.93667814,
+   "h3": "886d20c6e7fffff"
+  },
+  {
+   "nombre": "PAPELERIA JOEMI",
+   "colonia": "ESPEJO 1",
+   "lat": 17.99177493,
+   "lng": -92.95664156,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "PAPELERIA K DETALLES",
+   "colonia": "LAS BRISAS",
+   "lat": 17.97644494,
+   "lng": -92.92555632,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA KRISTELL",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97348465,
+   "lng": -92.98147889,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA L&M",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02334209,
+   "lng": -92.92423362,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA CARMELITA",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97331694,
+   "lng": -92.98899575,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA CASITA DE CLARETT Y AMAYRANI",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02803475,
+   "lng": -92.91694963,
+   "h3": "886d20c659fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA CHINITA",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97760425,
+   "lng": -92.91827252,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA CHISPA",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97195059,
+   "lng": -92.9669811,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA COLMENA",
+   "colonia": "VILLA HERMOSA",
+   "lat": 17.987027,
+   "lng": -92.92398525,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA CRAYOLA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02281611,
+   "lng": -92.91646152,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESCOLAR",
+   "colonia": "JESUS GARCIA",
+   "lat": 17.98699522,
+   "lng": -92.93125715,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESCOLAR",
+   "colonia": "INDECO",
+   "lat": 18.02101348,
+   "lng": -92.90116116,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESCOLAR",
+   "colonia": "INSURGENTES",
+   "lat": 18.02991927,
+   "lng": -92.90351627,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESCONDIDA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.97699149,
+   "lng": -92.95096999,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESQUINITA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02391765,
+   "lng": -92.92101324,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESQUINITA",
+   "colonia": "TAMULTE",
+   "lat": 17.97045202,
+   "lng": -92.95927112,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA ESTRELLA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02222526,
+   "lng": -92.9168101,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA GOMA",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00681694,
+   "lng": -92.94019197,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA LISTA",
+   "colonia": "LA MANGA I",
+   "lat": 17.9954886,
+   "lng": -92.91011678,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA LUPITA",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.96654642,
+   "lng": -92.90559263,
+   "h3": "886d20c68bfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA LUPITA",
+   "colonia": "ATASTA",
+   "lat": 17.98498295,
+   "lng": -92.95186221,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA MERCANTIL",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98005822,
+   "lng": -92.93991663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA PAPE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02708026,
+   "lng": -92.91781653,
+   "h3": "886d20c65bfffff"
+  },
+  {
+   "nombre": "PAPELERIA LA PAPE",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.9684631,
+   "lng": -92.90850683,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA PASADITA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02618774,
+   "lng": -92.92773705,
+   "h3": "886d20c655fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA PEKE",
+   "colonia": "GAVIOTAS SUR EXPLANADA",
+   "lat": 17.98213561,
+   "lng": -92.90876509,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA RANA",
+   "colonia": "FRANCISCO VILLA",
+   "lat": 18.02649371,
+   "lng": -92.89312474,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERIA LA UNION",
+   "colonia": "CENTRO",
+   "lat": 17.99647925,
+   "lng": -92.91507447,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA LAS CUATRO ESTACIONES",
+   "colonia": "ATASTA",
+   "lat": 17.980869,
+   "lng": -92.94605591,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "PAPELERIA LAS GEMELAS",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.96872012,
+   "lng": -92.90583717,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA LAS TABASQUEÑITAS",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.96680976,
+   "lng": -92.90946668,
+   "h3": "886d20c681fffff"
+  },
+  {
+   "nombre": "PAPELERIA LAURA",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.98136129,
+   "lng": -92.90714343,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "PAPELERIA LETY",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.96980791,
+   "lng": -92.99494709,
+   "h3": "886d20c467fffff"
+  },
+  {
+   "nombre": "PAPELERIA LICHITA",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.9776548,
+   "lng": -92.95876068,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA LORIEN",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97334345,
+   "lng": -92.97968007,
+   "h3": "886d20c40dfffff"
+  },
+  {
+   "nombre": "PAPELERIA LOS COLORINES",
+   "colonia": "GAVIOTAS SUR SECTOR MONAL",
+   "lat": 17.96604908,
+   "lng": -92.89861862,
+   "h3": "886d20c6d7fffff"
+  },
+  {
+   "nombre": "PAPELERIA LOS REYES",
+   "colonia": "REFORMA",
+   "lat": 17.97840936,
+   "lng": -92.92611552,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "PAPELERIA LUCY",
+   "colonia": "PAGES LLERGO",
+   "lat": 17.97700982,
+   "lng": -92.97042284,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA LUIS ARMANDO",
+   "colonia": "SABINA",
+   "lat": 17.9603576,
+   "lng": -92.96301995,
+   "h3": "886d20c40bfffff"
+  },
+  {
+   "nombre": "PAPELERIA MANOLO",
+   "colonia": "LAGUNAS I",
+   "lat": 18.03267385,
+   "lng": -92.89724454,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "PAPELERIA MANU",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.98028525,
+   "lng": -92.90745678,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "PAPELERIA MAPS",
+   "colonia": "CARRIZAL",
+   "lat": 17.98860572,
+   "lng": -92.96432539,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "PAPELERIA MARCA",
+   "colonia": "ATASTA",
+   "lat": 17.98607217,
+   "lng": -92.95463836,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "PAPELERIA MARIANAS",
+   "colonia": "PROGRESIVO DE CIUDAD INDUSTRIAL",
+   "lat": 18.0222961,
+   "lng": -92.8968523,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELERIA MARY",
+   "colonia": "PAGES LLERGO",
+   "lat": 17.97415847,
+   "lng": -92.96756736,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA MARY",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.99586765,
+   "lng": -92.91141355,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA MAS PAPEL",
+   "colonia": "IXTACOMITAN PRIMERA SECCION",
+   "lat": 17.95484809,
+   "lng": -92.96480142,
+   "h3": "886d20c41dfffff"
+  },
+  {
+   "nombre": "PAPELERIA MASHA",
+   "colonia": "PROGRESIVO CIUDAD INDUSTRIAL",
+   "lat": 18.0240631,
+   "lng": -92.90153429,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "PAPELERIA MAYGLON",
+   "colonia": "GUADALUPE BORJA",
+   "lat": 17.97424815,
+   "lng": -92.9646901,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCADO BYTE",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00655478,
+   "lng": -92.94403225,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCANTIL",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCERIA Y NOVEDADES",
+   "colonia": "LA MANGA I",
+   "lat": 17.99643254,
+   "lng": -92.90852378,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCERIA Y NOVEDADES EL ATOMO",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98190015,
+   "lng": -92.91806467,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCERIA Y NOVEDADES JK",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98297219,
+   "lng": -92.91914027,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCERIA Y NOVEDADES LA NENA",
+   "colonia": "GAVIOTAS SUR SAN JOSE",
+   "lat": 17.98334914,
+   "lng": -92.90784553,
+   "h3": "886d20c6c1fffff"
+  },
+  {
+   "nombre": "PAPELERIA MERCERIA Y NOVEDADES SAN JUDAS TADEO",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.98042258,
+   "lng": -92.90791814,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "PAPELERIA METROPOLI",
+   "colonia": "CURA HUESO",
+   "lat": 17.97008618,
+   "lng": -92.9252576,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "PAPELERIA MOVY",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00079279,
+   "lng": -92.91535986,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "PAPELERIA MOY",
+   "colonia": "CASA BLANCA 2DA SECC",
+   "lat": 18.01186526,
+   "lng": -92.90640268,
+   "h3": "886d208921fffff"
+  },
+  {
+   "nombre": "PAPELERIA MUNDO CREATIVO",
+   "colonia": "LINDA VISTA VILLAHERMOSA",
+   "lat": 17.99072691,
+   "lng": -92.9418772,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "PAPELERIA NAICID",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97934352,
+   "lng": -92.91894413,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA NEPTUNO",
+   "colonia": "INDECO",
+   "lat": 18.01968584,
+   "lng": -92.90077713,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "PAPELERIA NOMI 2",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02399476,
+   "lng": -92.92796977,
+   "h3": "886d20c655fffff"
+  },
+  {
+   "nombre": "PAPELERIA NORMA",
+   "colonia": "JOSE NARCISO ROVIROSA",
+   "lat": 17.99018913,
+   "lng": -92.93682858,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "PAPELERIA NOVEDADES Y REGALOS NOA",
+   "colonia": "REFORMA",
+   "lat": 17.97957059,
+   "lng": -92.92954875,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "PAPELERIA NOVEDADES Y REGALOS RAMOS",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98535123,
+   "lng": -92.94738819,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "PAPELERIA OFICCE NET",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.97621533,
+   "lng": -92.95284941,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA OFINET",
+   "colonia": "LA MANGA II",
+   "lat": 17.99953104,
+   "lng": -92.90953887,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "PAPELERIA PAGES",
+   "colonia": "PAGES LLERGO",
+   "lat": 17.98063672,
+   "lng": -92.96863015,
+   "h3": "886d20c441fffff"
+  },
+  {
+   "nombre": "PAPELERIA PATTY",
+   "colonia": "TAMULTE DE LAS BARRANCA",
+   "lat": 17.97259953,
+   "lng": -92.95468402,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "PAPELERIA PATTYS",
+   "colonia": "TAMULTE DE LAS BARRANCA",
+   "lat": 17.97259953,
+   "lng": -92.95468402,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "PAPELERIA PEREZ",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.0152237,
+   "lng": -92.92330268,
+   "h3": "886d20c657fffff"
+  },
+  {
+   "nombre": "PAPELERIA PIPO",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00686227,
+   "lng": -92.93834347,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "PAPELERIA PIPO",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00891275,
+   "lng": -92.93995572,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "PAPELERIA PRINT POINT",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.0278924,
+   "lng": -92.91697013,
+   "h3": "886d20c659fffff"
+  },
+  {
+   "nombre": "PAPELERIA RENYI",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9746798,
+   "lng": -92.95699263,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA REVOLUCION",
+   "colonia": "ATASTA",
+   "lat": 17.9828725,
+   "lng": -92.95362024,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "PAPELERIA RIVAS",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97244348,
+   "lng": -92.98113095,
+   "h3": "886d20c40dfffff"
+  },
+  {
+   "nombre": "PAPELERIA RODIZ",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02207602,
+   "lng": -92.91857489,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA ROSA",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97422681,
+   "lng": -92.96641511,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA RUBI",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.97989947,
+   "lng": -92.94743256,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "PAPELERIA SAN ANTONIO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02429682,
+   "lng": -92.92218188,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA SAN JOSE",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.98085184,
+   "lng": -92.90763706,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "PAPELERIA SAN JUDAS TADEO",
+   "colonia": "ATASTA",
+   "lat": 17.98158811,
+   "lng": -92.9574271,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA SANDY",
+   "colonia": "VILLA LAS FLORES",
+   "lat": 18.02870927,
+   "lng": -92.9025531,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "PAPELERIA SHALOM",
+   "colonia": "MIGUEL HIDALGO III ETAPA",
+   "lat": 17.97516904,
+   "lng": -92.97711523,
+   "h3": "886d20c447fffff"
+  },
+  {
+   "nombre": "PAPELERIA SHAMAR",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97345784,
+   "lng": -92.98115896,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA SHINER",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.9727967,
+   "lng": -92.90911014,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "ADOLFO LOPEZ MATEOS",
+   "lat": 17.99674588,
+   "lng": -92.93117618,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "CASA BLANCA",
+   "lat": 18.0004896,
+   "lng": -92.91482482,
+   "h3": "886d20c61bfffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "LA MANGA III",
+   "lat": 17.99441278,
+   "lng": -92.90775757,
+   "h3": "886d20c6c9fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "CASA BLANCA",
+   "lat": 18.00011544,
+   "lng": -92.91274599,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98696466,
+   "lng": -92.93153438,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "ATASTA",
+   "lat": 17.98167023,
+   "lng": -92.95823601,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "SABINA",
+   "lat": 17.95754298,
+   "lng": -92.95119226,
+   "h3": "886d20c419fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97403058,
+   "lng": -92.96633348,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR EXPLANADA",
+   "lat": 17.9809405,
+   "lng": -92.91096716,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "LA MANGA III",
+   "lat": 17.99512181,
+   "lng": -92.90836538,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97927486,
+   "lng": -92.91601437,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.98136082,
+   "lng": -92.90527823,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "LA MANGA 2",
+   "lat": 18.00202635,
+   "lng": -92.90916363,
+   "h3": "886d208927fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "ATASTA",
+   "lat": 17.98140749,
+   "lng": -92.95421463,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "MUNICIPAL",
+   "lat": 17.98482225,
+   "lng": -92.9239019,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "JOSE MARIA PINO SUAREZ TIERRA COLORADA III ETAPA",
+   "lat": 18.03264766,
+   "lng": -92.93620979,
+   "h3": "886d20c643fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.9852439,
+   "lng": -92.91614801,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97856167,
+   "lng": -92.90803146,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99139037,
+   "lng": -92.93169025,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "IXTACOMITAN",
+   "lat": 17.947358,
+   "lng": -92.96707914,
+   "h3": "886d20c415fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97481472,
+   "lng": -92.99080869,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR COQUITOS",
+   "lat": 17.96200857,
+   "lng": -92.9030291,
+   "h3": "886d20c68bfffff"
+  },
+  {
+   "nombre": "PAPELERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR COQUITOS",
+   "lat": 17.96447796,
+   "lng": -92.90238899,
+   "h3": "886d20c68bfffff"
+  },
+  {
+   "nombre": "PAPELERIA SURPRISE",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98053327,
+   "lng": -92.94852825,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "PAPELERIA SV COPIAS",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.96925178,
+   "lng": -92.93015985,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "PAPELERIA TIJERITAS",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.96192409,
+   "lng": -93.01293959,
+   "h3": "886d20c553fffff"
+  },
+  {
+   "nombre": "PAPELERIA TOHISU",
+   "colonia": "TAMULTE",
+   "lat": 17.97142684,
+   "lng": -92.95448687,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "PAPELERIA TONICEL",
+   "colonia": "GUAYABAL",
+   "lat": 17.97162547,
+   "lng": -92.92847919,
+   "h3": "886d20c6e3fffff"
+  },
+  {
+   "nombre": "PAPELERIA TORITO FERDINANS",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97347139,
+   "lng": -92.95994462,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA VALE",
+   "colonia": "GAVIOTAS SUR SECTOR ARMENIA",
+   "lat": 17.97415256,
+   "lng": -92.9096686,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA VALU",
+   "colonia": "ISLAS DEL MUNDO",
+   "lat": 17.97748068,
+   "lng": -92.98116439,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA WADYS",
+   "colonia": "1 DE MAYO",
+   "lat": 17.97305348,
+   "lng": -92.93394187,
+   "h3": "886d20c6e7fffff"
+  },
+  {
+   "nombre": "PAPELERIA WENDY",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98237004,
+   "lng": -92.91769354,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y ACCESORIOS LUXUURY CASSE",
+   "colonia": "GUADALAPUE BORJA",
+   "lat": 17.97700387,
+   "lng": -92.96547733,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y BONETERIA 911",
+   "colonia": "ESPEJO 1",
+   "lat": 17.99243175,
+   "lng": -92.95566705,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y CERRAJERIA KENYA",
+   "colonia": "VICENTE GUERRERO",
+   "lat": 18.03343761,
+   "lng": -92.89912274,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y CIBER GUERRERO",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.98185547,
+   "lng": -92.90654869,
+   "h3": "886d20c6c3fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y CIBER INTERNET LA RED",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97645133,
+   "lng": -92.91143101,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y CIBER SIN NOMBRE",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98380781,
+   "lng": -92.9349656,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "PAPELERIA Y CURIOSIDADES SIN NOMBRE",
+   "colonia": "CARRIZAL",
+   "lat": 17.9912088,
+   "lng": -92.96872781,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y MERCERIA",
+   "colonia": "BUENAVISTA 1RA SECCION",
+   "lat": 17.96142721,
+   "lng": -93.01794597,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y MERCERIA CHELY",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97235628,
+   "lng": -92.96668341,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y MERCERIA EL CUADERNITO",
+   "colonia": "EMILIANO ZAPATA",
+   "lat": 17.99569861,
+   "lng": -92.96939156,
+   "h3": "886d20c627fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y MERCERIA SILVIA",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98833225,
+   "lng": -92.93387797,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "PAPELERIA Y MERCERIA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97936916,
+   "lng": -92.90890764,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y MERCERIA XIMENA",
+   "colonia": "GUADALUPE BORJA",
+   "lat": 17.97793563,
+   "lng": -92.96492752,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES",
+   "colonia": "INDECO",
+   "lat": 18.01258924,
+   "lng": -92.89899134,
+   "h3": "886d20892bfffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES ABBA",
+   "colonia": "CENTRO",
+   "lat": 17.98994104,
+   "lng": -92.91810135,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES ALESSANDRA",
+   "colonia": "18 DE MARZO",
+   "lat": 17.97568851,
+   "lng": -92.96684744,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES DIANEY",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97376701,
+   "lng": -92.99173224,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES EL RINCIN DE JULIETTE",
+   "colonia": "GAVIOTAS SUR SECTOR COQUITO",
+   "lat": 17.96199998,
+   "lng": -92.9015744,
+   "h3": "886d20c68bfffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES FACE",
+   "colonia": "BLANCAS MARIPOSAS",
+   "lat": 17.95959905,
+   "lng": -92.94761972,
+   "h3": "886d20c453fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES JIRETH",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.98128894,
+   "lng": -92.95514608,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES LA ESQUINA",
+   "colonia": "LA MANGA III",
+   "lat": 17.99543598,
+   "lng": -92.90595757,
+   "h3": "886d20c6c9fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES LA LUPITA",
+   "colonia": "GAVIOTA SUR SECTOR ARMENIA",
+   "lat": 17.97098524,
+   "lng": -92.90870575,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES MARY",
+   "colonia": "TAMULTE",
+   "lat": 17.96775098,
+   "lng": -92.96017611,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES MONTUY",
+   "colonia": "OLMECA",
+   "lat": 18.03489225,
+   "lng": -92.89692817,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES MR. FROGS",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.97637813,
+   "lng": -92.91509888,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES PRISMA",
+   "colonia": "LA MANGA I",
+   "lat": 17.99589647,
+   "lng": -92.91085108,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES PUMAS",
+   "colonia": "CENTRO",
+   "lat": 17.9956016,
+   "lng": -92.92511518,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES SAN JUDAS TADEO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02362992,
+   "lng": -92.92537857,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y NOVEDADES SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR EXPLANADA",
+   "lat": 17.97905441,
+   "lng": -92.91171948,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y PASTELERIA FACE",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97252952,
+   "lng": -92.95607981,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "PAPELERIA Y SERIGRAFIA NAOVA",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98072326,
+   "lng": -92.91769804,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "PAPELERIA YIREH",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97310642,
+   "lng": -92.9813588,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "PAPELERIA YIRETH",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.96948938,
+   "lng": -92.99494433,
+   "h3": "886d20c467fffff"
+  },
+  {
+   "nombre": "PAPELERIA YNOVEDADES SIN NOMBRE",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97322958,
+   "lng": -92.95681666,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "PAPELERIA YOLI",
+   "colonia": "ROBERTO MADRAZO",
+   "lat": 18.02709801,
+   "lng": -92.89665206,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELIRIA SOFIA",
+   "colonia": "VICENTE GUERRERO",
+   "lat": 18.028672,
+   "lng": -92.89597005,
+   "h3": "886d208963fffff"
+  },
+  {
+   "nombre": "PAPELO",
+   "colonia": "CENTRO",
+   "lat": 17.99543844,
+   "lng": -92.92533986,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "PEPELERIA E INTERNET ELEMENTO",
+   "colonia": "REFORMA",
+   "lat": 17.97910494,
+   "lng": -92.92786826,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "PLANETA PAPEL",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98005822,
+   "lng": -92.93991663,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "PLANETA PAPEL",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99361259,
+   "lng": -92.93161625,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "PLANETA PAPEL",
+   "colonia": "PRIMERA DE MAYO",
+   "lat": 17.96787002,
+   "lng": -92.9419439,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "PLANETA PAPEL",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01418446,
+   "lng": -92.9202888,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "PRESTIGE",
+   "colonia": "LIDIA ESTHER",
+   "lat": 17.99623537,
+   "lng": -92.92850768,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "PRINTER SOLUTIONS",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.98543573,
+   "lng": -92.9363332,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "PRISMA PAPELERIA",
+   "colonia": "INDECO",
+   "lat": 18.02292797,
+   "lng": -92.90703745,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "SYMONE PROMOCIONALES",
+   "colonia": "CENTRO",
+   "lat": 17.99266958,
+   "lng": -92.91862338,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "TONY SUC VSA CONSTITUCION",
+   "colonia": "CENTRO",
+   "lat": 17.99524232,
+   "lng": -92.91394474,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "TONY SUC VSA SAN JOAQUIN",
+   "colonia": "CENTRO",
+   "lat": 17.96989841,
+   "lng": -92.96965854,
+   "h3": "886d20c409fffff"
+  },
+  {
+   "nombre": "TONY SUC VSA SENDERO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01995683,
+   "lng": -92.91152998,
+   "h3": "886d20892dfffff"
+  },
+  {
+   "nombre": "UN RINCONCITO AYA EN EL CIELO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01236696,
+   "lng": -92.9239175,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "VENTA DE ARTICULOS DE PAPELERIA SIN NOMBRE",
+   "colonia": "CARRIZAL",
+   "lat": 17.99168641,
+   "lng": -92.96967444,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "WOKING NOMINA",
+   "colonia": "SANTA ELENA",
+   "lat": 17.96823521,
+   "lng": -92.99223828,
+   "h3": "886d20c463fffff"
+  }
+ ]
+}

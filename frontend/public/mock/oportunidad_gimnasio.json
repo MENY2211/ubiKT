@@ -1,0 +1,1668 @@
+{
+ "giro": {
+  "texto": "gimnasio",
+  "codigo_act": "713943",
+  "nombre_act": "Centros de acondicionamiento físico del sector privado"
+ },
+ "ciudad": "Villahermosa, Tabasco",
+ "hexagonos": [
+  {
+   "h3": "886d20890dfffff",
+   "poblacion": 1020,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.056
+  },
+  {
+   "h3": "886d208921fffff",
+   "poblacion": 2396,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.263
+  },
+  {
+   "h3": "886d208923fffff",
+   "poblacion": 1878,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.206
+  },
+  {
+   "h3": "886d208925fffff",
+   "poblacion": 1676,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.184
+  },
+  {
+   "h3": "886d208927fffff",
+   "poblacion": 4880,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.535
+  },
+  {
+   "h3": "886d208929fffff",
+   "poblacion": 8477,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.186
+  },
+  {
+   "h3": "886d20892bfffff",
+   "poblacion": 1518,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.167
+  },
+  {
+   "h3": "886d20892dfffff",
+   "poblacion": 2751,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.151
+  },
+  {
+   "h3": "886d20893dfffff",
+   "poblacion": 43,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.005
+  },
+  {
+   "h3": "886d208961fffff",
+   "poblacion": 7297,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.267
+  },
+  {
+   "h3": "886d208963fffff",
+   "poblacion": 9117,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 1.0
+  },
+  {
+   "h3": "886d208965fffff",
+   "poblacion": 1641,
+   "competidores": 1,
+   "marginacion": "Alto",
+   "puntuacion": 0.09
+  },
+  {
+   "h3": "886d208967fffff",
+   "poblacion": 6989,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.383
+  },
+  {
+   "h3": "886d208969fffff",
+   "poblacion": 2617,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.096
+  },
+  {
+   "h3": "886d20896bfffff",
+   "poblacion": 3188,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.35
+  },
+  {
+   "h3": "886d20896dfffff",
+   "poblacion": 1260,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.138
+  },
+  {
+   "h3": "886d20c409fffff",
+   "poblacion": 3680,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.404
+  },
+  {
+   "h3": "886d20c40bfffff",
+   "poblacion": 995,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.109
+  },
+  {
+   "h3": "886d20c40dfffff",
+   "poblacion": 2633,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.144
+  },
+  {
+   "h3": "886d20c411fffff",
+   "poblacion": 684,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.075
+  },
+  {
+   "h3": "886d20c413fffff",
+   "poblacion": 274,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.03
+  },
+  {
+   "h3": "886d20c415fffff",
+   "poblacion": 59,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.003
+  },
+  {
+   "h3": "886d20c419fffff",
+   "poblacion": 1381,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.151
+  },
+  {
+   "h3": "886d20c41bfffff",
+   "poblacion": 803,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.088
+  },
+  {
+   "h3": "886d20c41dfffff",
+   "poblacion": 821,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.09
+  },
+  {
+   "h3": "886d20c429fffff",
+   "poblacion": 893,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.098
+  },
+  {
+   "h3": "886d20c42dfffff",
+   "poblacion": 2804,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.308
+  },
+  {
+   "h3": "886d20c441fffff",
+   "poblacion": 2614,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.287
+  },
+  {
+   "h3": "886d20c443fffff",
+   "poblacion": 7340,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.201
+  },
+  {
+   "h3": "886d20c445fffff",
+   "poblacion": 797,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.044
+  },
+  {
+   "h3": "886d20c447fffff",
+   "poblacion": 4770,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.523
+  },
+  {
+   "h3": "886d20c449fffff",
+   "poblacion": 2799,
+   "competidores": 2,
+   "marginacion": "Medio",
+   "puntuacion": 0.102
+  },
+  {
+   "h3": "886d20c44bfffff",
+   "poblacion": 4437,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.487
+  },
+  {
+   "h3": "886d20c451fffff",
+   "poblacion": 8430,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.231
+  },
+  {
+   "h3": "886d20c453fffff",
+   "poblacion": 2976,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.326
+  },
+  {
+   "h3": "886d20c455fffff",
+   "poblacion": 8894,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.244
+  },
+  {
+   "h3": "886d20c457fffff",
+   "poblacion": 4552,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.25
+  },
+  {
+   "h3": "886d20c459fffff",
+   "poblacion": 5877,
+   "competidores": 5,
+   "marginacion": "Bajo",
+   "puntuacion": 0.107
+  },
+  {
+   "h3": "886d20c45bfffff",
+   "poblacion": 2442,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.089
+  },
+  {
+   "h3": "886d20c45dfffff",
+   "poblacion": 10182,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.279
+  },
+  {
+   "h3": "886d20c461fffff",
+   "poblacion": 1461,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.08
+  },
+  {
+   "h3": "886d20c463fffff",
+   "poblacion": 3015,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.331
+  },
+  {
+   "h3": "886d20c467fffff",
+   "poblacion": 2349,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.258
+  },
+  {
+   "h3": "886d20c469fffff",
+   "poblacion": 68,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.007
+  },
+  {
+   "h3": "886d20c46bfffff",
+   "poblacion": 4636,
+   "competidores": 2,
+   "marginacion": "Medio",
+   "puntuacion": 0.169
+  },
+  {
+   "h3": "886d20c4cdfffff",
+   "poblacion": 215,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.024
+  },
+  {
+   "h3": "886d20c519fffff",
+   "poblacion": 760,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.083
+  },
+  {
+   "h3": "886d20c551fffff",
+   "poblacion": 170,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.019
+  },
+  {
+   "h3": "886d20c553fffff",
+   "poblacion": 1529,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.168
+  },
+  {
+   "h3": "886d20c557fffff",
+   "poblacion": 6072,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.333
+  },
+  {
+   "h3": "886d20c55bfffff",
+   "poblacion": 128,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.014
+  },
+  {
+   "h3": "886d20c601fffff",
+   "poblacion": 1906,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.209
+  },
+  {
+   "h3": "886d20c603fffff",
+   "poblacion": 3251,
+   "competidores": 3,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.089
+  },
+  {
+   "h3": "886d20c605fffff",
+   "poblacion": 1738,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.191
+  },
+  {
+   "h3": "886d20c607fffff",
+   "poblacion": 1526,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.056
+  },
+  {
+   "h3": "886d20c609fffff",
+   "poblacion": 1291,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.142
+  },
+  {
+   "h3": "886d20c60bfffff",
+   "poblacion": 2230,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.245
+  },
+  {
+   "h3": "886d20c60dfffff",
+   "poblacion": 613,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.067
+  },
+  {
+   "h3": "886d20c611fffff",
+   "poblacion": 1946,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.213
+  },
+  {
+   "h3": "886d20c613fffff",
+   "poblacion": 5774,
+   "competidores": 7,
+   "marginacion": "Bajo",
+   "puntuacion": 0.079
+  },
+  {
+   "h3": "886d20c615fffff",
+   "poblacion": 2307,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.253
+  },
+  {
+   "h3": "886d20c617fffff",
+   "poblacion": 5946,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.13
+  },
+  {
+   "h3": "886d20c619fffff",
+   "poblacion": 1758,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.096
+  },
+  {
+   "h3": "886d20c61bfffff",
+   "poblacion": 1639,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.18
+  },
+  {
+   "h3": "886d20c61dfffff",
+   "poblacion": 1582,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.174
+  },
+  {
+   "h3": "886d20c621fffff",
+   "poblacion": 4,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c623fffff",
+   "poblacion": 1126,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.124
+  },
+  {
+   "h3": "886d20c627fffff",
+   "poblacion": 0,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c629fffff",
+   "poblacion": 0,
+   "competidores": 0,
+   "marginacion": null,
+   "puntuacion": 0.0
+  },
+  {
+   "h3": "886d20c62bfffff",
+   "poblacion": 307,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.011
+  },
+  {
+   "h3": "886d20c631fffff",
+   "poblacion": 3392,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.186
+  },
+  {
+   "h3": "886d20c633fffff",
+   "poblacion": 3685,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.202
+  },
+  {
+   "h3": "886d20c635fffff",
+   "poblacion": 5720,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.314
+  },
+  {
+   "h3": "886d20c637fffff",
+   "poblacion": 6236,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.137
+  },
+  {
+   "h3": "886d20c639fffff",
+   "poblacion": 2520,
+   "competidores": 6,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.039
+  },
+  {
+   "h3": "886d20c63bfffff",
+   "poblacion": 5253,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.192
+  },
+  {
+   "h3": "886d20c63dfffff",
+   "poblacion": 4551,
+   "competidores": 2,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.166
+  },
+  {
+   "h3": "886d20c641fffff",
+   "poblacion": 331,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.036
+  },
+  {
+   "h3": "886d20c643fffff",
+   "poblacion": 1416,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.155
+  },
+  {
+   "h3": "886d20c647fffff",
+   "poblacion": 422,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.046
+  },
+  {
+   "h3": "886d20c651fffff",
+   "poblacion": 5361,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.118
+  },
+  {
+   "h3": "886d20c653fffff",
+   "poblacion": 4372,
+   "competidores": 4,
+   "marginacion": "Medio",
+   "puntuacion": 0.096
+  },
+  {
+   "h3": "886d20c655fffff",
+   "poblacion": 2811,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.308
+  },
+  {
+   "h3": "886d20c657fffff",
+   "poblacion": 4261,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.467
+  },
+  {
+   "h3": "886d20c659fffff",
+   "poblacion": 1397,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.153
+  },
+  {
+   "h3": "886d20c65bfffff",
+   "poblacion": 4427,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.486
+  },
+  {
+   "h3": "886d20c65dfffff",
+   "poblacion": 422,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.046
+  },
+  {
+   "h3": "886d20c663fffff",
+   "poblacion": 58,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.006
+  },
+  {
+   "h3": "886d20c681fffff",
+   "poblacion": 2232,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.245
+  },
+  {
+   "h3": "886d20c685fffff",
+   "poblacion": 299,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.033
+  },
+  {
+   "h3": "886d20c689fffff",
+   "poblacion": 7982,
+   "competidores": 1,
+   "marginacion": "Medio",
+   "puntuacion": 0.438
+  },
+  {
+   "h3": "886d20c68bfffff",
+   "poblacion": 3509,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.385
+  },
+  {
+   "h3": "886d20c68dfffff",
+   "poblacion": 2348,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.258
+  },
+  {
+   "h3": "886d20c69dfffff",
+   "poblacion": 689,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.076
+  },
+  {
+   "h3": "886d20c6a1fffff",
+   "poblacion": 1222,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.134
+  },
+  {
+   "h3": "886d20c6a5fffff",
+   "poblacion": 2862,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.157
+  },
+  {
+   "h3": "886d20c6a7fffff",
+   "poblacion": 200,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.022
+  },
+  {
+   "h3": "886d20c6a9fffff",
+   "poblacion": 982,
+   "competidores": 1,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.054
+  },
+  {
+   "h3": "886d20c6abfffff",
+   "poblacion": 156,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.017
+  },
+  {
+   "h3": "886d20c6adfffff",
+   "poblacion": 1090,
+   "competidores": 0,
+   "marginacion": "Muy bajo",
+   "puntuacion": 0.12
+  },
+  {
+   "h3": "886d20c6c1fffff",
+   "poblacion": 3147,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.345
+  },
+  {
+   "h3": "886d20c6c3fffff",
+   "poblacion": 4405,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.483
+  },
+  {
+   "h3": "886d20c6c5fffff",
+   "poblacion": 4858,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.133
+  },
+  {
+   "h3": "886d20c6c7fffff",
+   "poblacion": 10438,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.229
+  },
+  {
+   "h3": "886d20c6c9fffff",
+   "poblacion": 4210,
+   "competidores": 0,
+   "marginacion": "Medio",
+   "puntuacion": 0.462
+  },
+  {
+   "h3": "886d20c6cdfffff",
+   "poblacion": 6322,
+   "competidores": 3,
+   "marginacion": "Bajo",
+   "puntuacion": 0.173
+  },
+  {
+   "h3": "886d20c6d1fffff",
+   "poblacion": 237,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.026
+  },
+  {
+   "h3": "886d20c6d5fffff",
+   "poblacion": 1825,
+   "competidores": 1,
+   "marginacion": "Alto",
+   "puntuacion": 0.1
+  },
+  {
+   "h3": "886d20c6d7fffff",
+   "poblacion": 1185,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.13
+  },
+  {
+   "h3": "886d20c6e1fffff",
+   "poblacion": 6154,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.337
+  },
+  {
+   "h3": "886d20c6e3fffff",
+   "poblacion": 3276,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.359
+  },
+  {
+   "h3": "886d20c6e5fffff",
+   "poblacion": 4158,
+   "competidores": 4,
+   "marginacion": "Bajo",
+   "puntuacion": 0.091
+  },
+  {
+   "h3": "886d20c6e7fffff",
+   "poblacion": 3233,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.355
+  },
+  {
+   "h3": "886d20c6e9fffff",
+   "poblacion": 8231,
+   "competidores": 6,
+   "marginacion": "Bajo",
+   "puntuacion": 0.129
+  },
+  {
+   "h3": "886d20c6ebfffff",
+   "poblacion": 7502,
+   "competidores": 2,
+   "marginacion": "Bajo",
+   "puntuacion": 0.274
+  },
+  {
+   "h3": "886d20c6edfffff",
+   "poblacion": 7719,
+   "competidores": 1,
+   "marginacion": "Bajo",
+   "puntuacion": 0.423
+  },
+  {
+   "h3": "886d20d497fffff",
+   "poblacion": 16,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.002
+  },
+  {
+   "h3": "886d20d4b3fffff",
+   "poblacion": 237,
+   "competidores": 0,
+   "marginacion": "Alto",
+   "puntuacion": 0.026
+  },
+  {
+   "h3": "886d20d4bbfffff",
+   "poblacion": 2,
+   "competidores": 0,
+   "marginacion": "Bajo",
+   "puntuacion": 0.0
+  }
+ ],
+ "top5": [
+  {
+   "h3": "886d208963fffff",
+   "lat": 18.025644,
+   "lng": -92.895476,
+   "explicacion": "9,117 habitantes y 0 gimnasios en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d208927fffff",
+   "lat": 18.002392,
+   "lng": -92.908464,
+   "explicacion": "4,880 habitantes y 0 gimnasios en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c447fffff",
+   "lat": 17.976514,
+   "lng": -92.975191,
+   "explicacion": "4,770 habitantes y 0 gimnasios en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c44bfffff",
+   "lat": 17.984706,
+   "lng": -92.961906,
+   "explicacion": "4,437 habitantes y 0 gimnasios en la zona. Nivel de marginación: Bajo. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  },
+  {
+   "h3": "886d20c65bfffff",
+   "lat": 18.024777,
+   "lng": -92.913391,
+   "explicacion": "4,427 habitantes y 0 gimnasios en la zona. Nivel de marginación: Medio. (Texto de ejemplo; en la app lo redacta Bedrock.)"
+  }
+ ],
+ "competidores": [
+  {
+   "nombre": "ALFA GIM",
+   "colonia": "IXTACOMITAN",
+   "lat": 17.94948829,
+   "lng": -92.96511406,
+   "h3": "886d20c415fffff"
+  },
+  {
+   "nombre": "ANY TIME FITNESS",
+   "colonia": "ATASTA",
+   "lat": 17.97753415,
+   "lng": -92.9429231,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "ANY TIMES FITNESS",
+   "colonia": "MULTIOCHENTA",
+   "lat": 18.00420138,
+   "lng": -92.95555424,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "AZTECA FITNESS GYM",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.9839062,
+   "lng": -92.91749062,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "BEAT RIDE",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99762362,
+   "lng": -92.94180238,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "BIM FIT",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00231033,
+   "lng": -92.94541223,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "BLACK PHOENIX TRAINING GYM",
+   "colonia": "MAYITO",
+   "lat": 17.98624399,
+   "lng": -92.92979057,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "BPM CALISTENIA Y ENTRENAMIENTO FUNCIONAL",
+   "colonia": "VILLA LAS FUENTES",
+   "lat": 17.97041673,
+   "lng": -92.95340026,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "BYKERS GYM",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97698992,
+   "lng": -92.91344972,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "CARRERA S GYM",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98622483,
+   "lng": -92.95025891,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "CARRERAS GYM",
+   "colonia": "CENTRO",
+   "lat": 17.99639542,
+   "lng": -92.9158107,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "CLASES DE BAILE DE ZUMBA SIN NOMBRE",
+   "colonia": "GAVIOTAS SUR SECTOR SAN JOSE",
+   "lat": 17.97629519,
+   "lng": -92.90988693,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "CLASES DE ZUMBA Y TKD",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00658329,
+   "lng": -92.94404877,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "CONECT STUDIO",
+   "colonia": "LINDAVISTA",
+   "lat": 17.99448664,
+   "lng": -92.94246527,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "COREOGRAFIA",
+   "colonia": "INFONAVIT ATASTA",
+   "lat": 17.9776595,
+   "lng": -92.95966627,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "CORR VILLAHERMOSA",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00333729,
+   "lng": -92.95663602,
+   "h3": "886d20c62bfffff"
+  },
+  {
+   "nombre": "CURVES GYM",
+   "colonia": "GALAXIA",
+   "lat": 17.99895331,
+   "lng": -92.94947792,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "DARIUS GYM",
+   "colonia": "INDECO",
+   "lat": 18.02145797,
+   "lng": -92.8983617,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "DARIUS GYM",
+   "colonia": "INDECO",
+   "lat": 18.0211769,
+   "lng": -92.89857489,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "ENTRENAMIENTO FUNCIONAL CROSSFIT THE ROCK",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98127408,
+   "lng": -92.91972527,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "EXODOS FITNESS STUDIO",
+   "colonia": "TABASCO 2000",
+   "lat": 17.9980278,
+   "lng": -92.94333775,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "FIT CLUB",
+   "colonia": "ROBERTO MADRAZO",
+   "lat": 18.03044749,
+   "lng": -92.89789036,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "FIT GYM",
+   "colonia": "REFORMA",
+   "lat": 17.98593463,
+   "lng": -92.93005904,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "FITNES GYM PINEDA",
+   "colonia": "ATASTA",
+   "lat": 17.98332219,
+   "lng": -92.95127348,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "FREDOM FITNES CENTER",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00089282,
+   "lng": -92.94131403,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "FUSION FIT WOMAN",
+   "colonia": "CENTRO",
+   "lat": 17.98873435,
+   "lng": -92.92332711,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "GIM LA APLANADORA",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.97979002,
+   "lng": -92.91393824,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "GIMNACIO COLOR GIM",
+   "colonia": "GUDALUPE BORJA",
+   "lat": 17.97410587,
+   "lng": -92.96307952,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "GIMNACIO MIXTO DE PESAS ABRAXAS BODY TEMPLE",
+   "colonia": "REFORMA",
+   "lat": 17.98176807,
+   "lng": -92.9346705,
+   "h3": "886d20c6edfffff"
+  },
+  {
+   "nombre": "GIMNACIO MIXTO TINANIUM GYM",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.98756549,
+   "lng": -92.91571172,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "GIMNASIO ACTITUD POLE STUDIO",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97364995,
+   "lng": -92.94922177,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "GIMNASIO APEX GYM",
+   "colonia": "FRAMBOYANES",
+   "lat": 18.0086407,
+   "lng": -92.92242129,
+   "h3": "886d20c619fffff"
+  },
+  {
+   "nombre": "GIMNASIO CARLOS ALAMILLA",
+   "colonia": "NUEVA VILLAHERMOSA",
+   "lat": 17.9943072,
+   "lng": -92.93072468,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "GIMNASIO CAZAL SPORTS GYM",
+   "colonia": "CENTRO",
+   "lat": 17.99294637,
+   "lng": -92.91808846,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "GIMNASIO CHOCOS SPORT",
+   "colonia": "NUEVA PENSIONES",
+   "lat": 17.97236785,
+   "lng": -92.96625417,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "GIMNASIO EGOS",
+   "colonia": "PROGRESIVO CIUDAD INDUSTRIAL",
+   "lat": 18.02035425,
+   "lng": -92.89849875,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "GIMNASIO ESTUDIO FITNES",
+   "colonia": "VILLA LOS ARCOS",
+   "lat": 17.9755732,
+   "lng": -92.95947955,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "GIMNASIO FIT MOVE",
+   "colonia": "SABINA",
+   "lat": 17.96047377,
+   "lng": -92.95322517,
+   "h3": "886d20c457fffff"
+  },
+  {
+   "nombre": "GIMNASIO FORT GYM",
+   "colonia": "PUNTA BRAVA",
+   "lat": 17.96904612,
+   "lng": -92.96420765,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "GIMNASIO GYM EXTREME FIT",
+   "colonia": "TAMULTE",
+   "lat": 17.97345782,
+   "lng": -92.95360486,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "GIMNASIO KARINA GYM",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.99356417,
+   "lng": -92.91226507,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "GIMNASIO LEGACY CROSSFIT",
+   "colonia": "DEL BOSQUE",
+   "lat": 17.97364995,
+   "lng": -92.94922177,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "GIMNASIO MASTER GYM",
+   "colonia": "TULIPANES",
+   "lat": 17.98035987,
+   "lng": -92.92484964,
+   "h3": "886d20c6ebfffff"
+  },
+  {
+   "nombre": "GIMNASIO MIXTO C.A.M.GYM",
+   "colonia": "GUADALUPE BORJA",
+   "lat": 17.9770482,
+   "lng": -92.96408967,
+   "h3": "886d20c443fffff"
+  },
+  {
+   "nombre": "GIMNASIO MIXTO PANTHER",
+   "colonia": "GAVIOTAS SUR",
+   "lat": 17.97499771,
+   "lng": -92.91025274,
+   "h3": "886d20c689fffff"
+  },
+  {
+   "nombre": "GIMNASIO OTIS",
+   "colonia": "ATASTA",
+   "lat": 17.98321524,
+   "lng": -92.95314275,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "GIMNASIO PALMAS GYM",
+   "colonia": "MUNICIPAL",
+   "lat": 17.98354324,
+   "lng": -92.92395085,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "GIMNASIO PR-420",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98150857,
+   "lng": -92.94571557,
+   "h3": "886d20c633fffff"
+  },
+  {
+   "nombre": "GIMNASIO STRON GYM",
+   "colonia": "PENSIONES",
+   "lat": 17.97703179,
+   "lng": -92.94794699,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "GIMNASIO SU FIT",
+   "colonia": "CENTRO",
+   "lat": 17.99306111,
+   "lng": -92.91848886,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "GIMNASIO TITANIUM",
+   "colonia": "ESTRELLAS DE BUENAVISTA",
+   "lat": 17.96205032,
+   "lng": -93.01618849,
+   "h3": "886d20c557fffff"
+  },
+  {
+   "nombre": "GIMNASIO TRAININ GYM",
+   "colonia": "LAGUNAS I",
+   "lat": 18.03648929,
+   "lng": -92.89789001,
+   "h3": "886d208961fffff"
+  },
+  {
+   "nombre": "GIMNASIO ZONA TRAINER",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97959425,
+   "lng": -92.9808878,
+   "h3": "886d20c445fffff"
+  },
+  {
+   "nombre": "GOMGAR GYM",
+   "colonia": "VILLA HERMOSA",
+   "lat": 17.99105859,
+   "lng": -92.92392614,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "GRAY DOG BOX",
+   "colonia": "REFORMA",
+   "lat": 17.98241377,
+   "lng": -92.93207099,
+   "h3": "886d20c6e1fffff"
+  },
+  {
+   "nombre": "GYM ARIA 51",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02477968,
+   "lng": -92.92033733,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "GYM ATLAS",
+   "colonia": "CENTRO",
+   "lat": 17.98925392,
+   "lng": -92.92219486,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "GYM ENERGYM",
+   "colonia": "CENTRO",
+   "lat": 17.99039302,
+   "lng": -92.92064466,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "GYM EVOLUTION",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01870273,
+   "lng": -92.92154456,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "GYM FITNESS",
+   "colonia": "REAL DEL SUR",
+   "lat": 17.96820803,
+   "lng": -92.94810388,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "GYM FLUX",
+   "colonia": "ANACLETO CANABAL 1ERA SECCION",
+   "lat": 17.97370848,
+   "lng": -92.99587372,
+   "h3": "886d20c461fffff"
+  },
+  {
+   "nombre": "GYM MIXTO",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97381552,
+   "lng": -92.98090814,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "GYM MUTANS",
+   "colonia": "HERIBERTO KEHOE VICENT",
+   "lat": 18.00883346,
+   "lng": -92.93998992,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "GYM OLIMPUS",
+   "colonia": "PROGRESIVO CIUDAD INDUSTRIAL",
+   "lat": 18.02644055,
+   "lng": -92.90269472,
+   "h3": "886d208967fffff"
+  },
+  {
+   "nombre": "GYM PITBOXBUL",
+   "colonia": "FRANCISCO VILLA",
+   "lat": 18.02781895,
+   "lng": -92.88720535,
+   "h3": "886d20890dfffff"
+  },
+  {
+   "nombre": "GYMNACIO DEBOX SAMMY VENTURA",
+   "colonia": "EL RECREO",
+   "lat": 18.01524964,
+   "lng": -92.9208009,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "HANGAR GYM",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00728222,
+   "lng": -92.93930072,
+   "h3": "886d20c603fffff"
+  },
+  {
+   "nombre": "HANGAR GYM",
+   "colonia": "VILLA BRISA",
+   "lat": 17.96629812,
+   "lng": -92.93065471,
+   "h3": "886d20c6a9fffff"
+  },
+  {
+   "nombre": "HANGAR GYM",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01412525,
+   "lng": -92.91754931,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "HANGAR GYM",
+   "colonia": "ISLAS DEL MUNDO",
+   "lat": 17.97965486,
+   "lng": -92.98201038,
+   "h3": "886d20c46bfffff"
+  },
+  {
+   "nombre": "HANGAR GYM GEMELOS",
+   "colonia": "ATASTA",
+   "lat": 17.98193348,
+   "lng": -92.94939657,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "IRON BODY GYM",
+   "colonia": "CARRIZAL",
+   "lat": 17.99253563,
+   "lng": -92.96213956,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "JKN GIMNASIO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02541842,
+   "lng": -92.91824286,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "JM ESTUDIO",
+   "colonia": "GIL Y SAENZ",
+   "lat": 17.99168379,
+   "lng": -92.93254437,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "M CROSSFIT GYM ESPECIALIZADO",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.97315037,
+   "lng": -92.96258845,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "MAGGIA FITNESS",
+   "colonia": "PRIMERO DE MAYO",
+   "lat": 17.97798973,
+   "lng": -92.93892921,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "MENALAGYM",
+   "colonia": "BLANCAS MARIPOSAS",
+   "lat": 17.95750846,
+   "lng": -92.9449484,
+   "h3": "886d20c6a5fffff"
+  },
+  {
+   "nombre": "MUSCLEFIT",
+   "colonia": "ESPEJO 1",
+   "lat": 17.99213269,
+   "lng": -92.9570559,
+   "h3": "886d20c635fffff"
+  },
+  {
+   "nombre": "N FORMA GYM",
+   "colonia": "MULTIOCHENTA",
+   "lat": 18.0005436,
+   "lng": -92.9538833,
+   "h3": "886d20c63dfffff"
+  },
+  {
+   "nombre": "NF POWERFUL TRAINING",
+   "colonia": "LIDIA ESTHER",
+   "lat": 17.99616839,
+   "lng": -92.92907769,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "NYC FITNESS",
+   "colonia": "BOSQUES DE VILLAHERMOSA",
+   "lat": 18.0060221,
+   "lng": -92.94682155,
+   "h3": "886d20c607fffff"
+  },
+  {
+   "nombre": "OLYMPUS GYM",
+   "colonia": "CENTRO",
+   "lat": 17.9946763,
+   "lng": -92.92376726,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "POLE SPORT STUDIO",
+   "colonia": "CENTRO",
+   "lat": 17.99472212,
+   "lng": -92.92325705,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "REVONICK HOUSE",
+   "colonia": "BOSQUES DE VILLAHERMOSA",
+   "lat": 18.01137815,
+   "lng": -92.94970083,
+   "h3": "886d20c607fffff"
+  },
+  {
+   "nombre": "ROYAL GYM",
+   "colonia": "GAVIOTAS NORTE",
+   "lat": 17.9911465,
+   "lng": -92.91324422,
+   "h3": "886d20c6cdfffff"
+  },
+  {
+   "nombre": "SKY FIT GYM",
+   "colonia": "INDECO",
+   "lat": 18.02190265,
+   "lng": -92.89821194,
+   "h3": "886d208929fffff"
+  },
+  {
+   "nombre": "SMART FIT CARRIZAL VILLAHERMOSA",
+   "colonia": "CARRIZAL",
+   "lat": 17.9893428,
+   "lng": -92.96431653,
+   "h3": "886d20c449fffff"
+  },
+  {
+   "nombre": "SMART FIT CRYSTAL VILLAHERMOSA",
+   "colonia": "ATASTA DE SERRA",
+   "lat": 17.98147544,
+   "lng": -92.94144265,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "SMART FIT SENDERO VILLAHERMOSA",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02047094,
+   "lng": -92.91211174,
+   "h3": "886d20892dfffff"
+  },
+  {
+   "nombre": "SMART FIT VILLAHERMOSA ALMACENES",
+   "colonia": "CENTRO DELEGACION SEIS",
+   "lat": 17.99771554,
+   "lng": -92.92230253,
+   "h3": "886d20c613fffff"
+  },
+  {
+   "nombre": "SPARTAN GYM",
+   "colonia": "VILLA HERMOSA",
+   "lat": 17.98965133,
+   "lng": -92.92633987,
+   "h3": "886d20c6e9fffff"
+  },
+  {
+   "nombre": "SPORT BODY FITNESS",
+   "colonia": "TAMULTE",
+   "lat": 17.96987193,
+   "lng": -92.95687553,
+   "h3": "886d20c451fffff"
+  },
+  {
+   "nombre": "SPORT CITY VILLA HERMOSA",
+   "colonia": "TABASCO 200",
+   "lat": 17.99339707,
+   "lng": -92.94742325,
+   "h3": "886d20c631fffff"
+  },
+  {
+   "nombre": "SPORT LIFE GYM VILLAHERMOSA",
+   "colonia": "TABASCO 2000",
+   "lat": 18.00053756,
+   "lng": -92.94560502,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "STEEL BODY",
+   "colonia": "LAGUNAS III",
+   "lat": 18.03838836,
+   "lng": -92.89590274,
+   "h3": "886d208969fffff"
+  },
+  {
+   "nombre": "SUCAS GYM",
+   "colonia": "CIUDAD INDUSTRIAL",
+   "lat": 18.03263266,
+   "lng": -92.90471885,
+   "h3": "886d208965fffff"
+  },
+  {
+   "nombre": "SUCAS GYM",
+   "colonia": "ROVIROSA",
+   "lat": 17.99050075,
+   "lng": -92.93786286,
+   "h3": "886d20c63bfffff"
+  },
+  {
+   "nombre": "SUMBA JANE",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02355167,
+   "lng": -92.92395337,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "THUNDER GYM",
+   "colonia": "ATASTA",
+   "lat": 17.98507777,
+   "lng": -92.95377644,
+   "h3": "886d20c637fffff"
+  },
+  {
+   "nombre": "TOPBOH",
+   "colonia": "ATASTA",
+   "lat": 17.97977667,
+   "lng": -92.95072347,
+   "h3": "886d20c459fffff"
+  },
+  {
+   "nombre": "TOROS GYM MIXTO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.02442603,
+   "lng": -92.9206629,
+   "h3": "886d20c651fffff"
+  },
+  {
+   "nombre": "VECTOR GYM",
+   "colonia": "TABASCO 2000",
+   "lat": 17.99836336,
+   "lng": -92.94590924,
+   "h3": "886d20c639fffff"
+  },
+  {
+   "nombre": "VIDA FITNESS",
+   "colonia": "NUEVA VILLA HERMOSA",
+   "lat": 17.99493746,
+   "lng": -92.92775766,
+   "h3": "886d20c617fffff"
+  },
+  {
+   "nombre": "WORK FIT",
+   "colonia": "DEPORTIVA",
+   "lat": 17.977096,
+   "lng": -92.94193874,
+   "h3": "886d20c6e5fffff"
+  },
+  {
+   "nombre": "WORKOUMEC GIMNASIO",
+   "colonia": "JOSE MARIA PINO SUAREZ",
+   "lat": 18.01590358,
+   "lng": -92.9204927,
+   "h3": "886d20c653fffff"
+  },
+  {
+   "nombre": "WWORLD GYM",
+   "colonia": "TAMULTE DE LAS BARRANCAS",
+   "lat": 17.9750716,
+   "lng": -92.96030925,
+   "h3": "886d20c45dfffff"
+  },
+  {
+   "nombre": "YUMMY FIT",
+   "colonia": "CENTRO",
+   "lat": 17.98931619,
+   "lng": -92.92047334,
+   "h3": "886d20c6c5fffff"
+  },
+  {
+   "nombre": "ZONA FIT",
+   "colonia": "LA CEIBA",
+   "lat": 17.97386449,
+   "lng": -92.94516046,
+   "h3": "886d20c45bfffff"
+  },
+  {
+   "nombre": "ZONE GYM",
+   "colonia": "TAMULTE",
+   "lat": 17.96891123,
+   "lng": -92.95925067,
+   "h3": "886d20c455fffff"
+  },
+  {
+   "nombre": "ZUMBA FITNESS WORLD",
+   "colonia": "LAGUNAS II",
+   "lat": 18.03940714,
+   "lng": -92.89845059,
+   "h3": "886d208969fffff"
+  },
+  {
+   "nombre": "ZUMBA MARCE",
+   "colonia": "TRIUNFO LA MANGA",
+   "lat": 17.98145032,
+   "lng": -92.91319925,
+   "h3": "886d20c6c7fffff"
+  },
+  {
+   "nombre": "ZUMBA ROSE",
+   "colonia": "GAVIOTAS SUR MONAL PRIMERA",
+   "lat": 17.97238535,
+   "lng": -92.90293398,
+   "h3": "886d20c6d5fffff"
+  },
+  {
+   "nombre": "ZUMBA-FUNCIONAL-STEEL JUMP-KARATE",
+   "colonia": "MIGUEL HIDALGO",
+   "lat": 17.97317738,
+   "lng": -92.979691,
+   "h3": "886d20c40dfffff"
+  }
+ ]
+}
