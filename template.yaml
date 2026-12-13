@@ -1,4 +1,7 @@
-# AWS SAM: backend de UbiKT (API Gateway HTTP API + Lambda + DynamoDB)
+# AWS SAM: backend de UbiKT
+#   API:      API Gateway HTTP API + Lambda + DynamoDB + Athena + Location Service + Bedrock
+#   Datos:    Glue (ETL) orquestado por Step Functions y programado con EventBridge Scheduler
+#   Monitoreo: panel de CloudWatch
 # Despliegue (desde la raiz del proyecto):
 #   sam deploy --guided            (la primera vez)
 #   sam deploy                     (las siguientes)
@@ -43,6 +46,9 @@ Resources:
   Api:
     Type: AWS::Serverless::HttpApi
     Properties:
+      DefaultRouteSettings:            # protege los creditos si alguien abusa de la URL publica
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
       CorsConfiguration:
         AllowOrigins: ["*"]
         AllowMethods: [GET, OPTIONS]
@@ -95,9 +101,113 @@ Resources:
           Type: HttpApi
           Properties: {ApiId: !Ref Api, Path: /salud, Method: GET}
 
+  # -------------------------------------------------------------------------
+  # Datos: ETL en AWS Glue, orquestado por Step Functions
+  # -------------------------------------------------------------------------
+  GlueRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: {Service: glue.amazonaws.com}
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSGlueServiceRole
+      Policies:
+        - PolicyName: datos-ubikt
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject, s3:DeleteObject]
+                Resource: !Sub "arn:aws:s3:::${BucketDatos}/*"
+              - Effect: Allow
+                Action: [s3:ListBucket]
+                Resource: !Sub "arn:aws:s3:::${BucketDatos}"
+
+  EtlJob:
+    Type: AWS::Glue::Job
+    Properties:
+      Name: ubikt-etl
+      Description: UbiKT - Censo 2020 + Intercensal 2025 + CONAPO + DENUE a hexagonos H3 (Parquet)
+      Role: !GetAtt GlueRole.Arn
+      Command:
+        Name: pythonshell
+        PythonVersion: "3.9"
+        ScriptLocation: !Sub "s3://${BucketDatos}/scripts/glue_job.py"
+      MaxCapacity: 1
+      Timeout: 30
+      GlueVersion: "3.0"
+      DefaultArguments:
+        "--ENTRADA": !Sub "s3://${BucketDatos}/raw/"
+        "--SALIDA": !Sub "s3://${BucketDatos}/clean/"
+        "library-set": analytics
+        "--additional-python-modules": "geopandas>=0.14,pyogrio,h3>=4.1,pyarrow"
+
+  EtlPipeline:
+    Type: AWS::Serverless::StateMachine
+    Properties:
+      Name: ubikt-pipeline-datos
+      Definition:
+        Comment: "UbiKT: procesa los datos publicos del INEGI y CONAPO con AWS Glue"
+        StartAt: EjecutarETL
+        States:
+          EjecutarETL:
+            Type: Task
+            Resource: arn:aws:states:::glue:startJobRun.sync
+            Parameters:
+              JobName: ubikt-etl
+            Retry:
+              - ErrorEquals: ["States.ALL"]
+                IntervalSeconds: 60
+                MaxAttempts: 1
+            Next: Listo
+          Listo:
+            Type: Succeed
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [glue:StartJobRun, glue:GetJobRun, glue:GetJobRuns, glue:BatchStopJobRun]
+              Resource: !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:job/ubikt-etl"
+      Events:
+        Semestral:
+          Type: ScheduleV2
+          Properties:
+            Name: ubikt-actualizacion-datos
+            Description: Reprocesa los datos cuando el INEGI actualiza el DENUE (mayo y noviembre)
+            ScheduleExpression: "cron(0 6 1 6,12 ? *)"
+            ScheduleExpressionTimezone: America/Mexico_City
+
+  # -------------------------------------------------------------------------
+  # Monitoreo
+  # -------------------------------------------------------------------------
+  Panel:
+    Type: AWS::CloudWatch::Dashboard
+    Properties:
+      DashboardName: ubikt
+      DashboardBody: !Sub |
+        {"widgets":[
+          {"type":"metric","x":0,"y":0,"width":12,"height":6,"properties":{"title":"Consultas a la API","region":"${AWS::Region}","stat":"Sum","period":300,
+            "metrics":[["AWS/ApiGateway","Count","ApiId","${Api}"]]}},
+          {"type":"metric","x":12,"y":0,"width":12,"height":6,"properties":{"title":"Tiempo de respuesta de Lambda (ms)","region":"${AWS::Region}","period":300,
+            "metrics":[["AWS/Lambda","Duration","FunctionName","${ApiFunction}",{"stat":"Average","label":"Promedio"}],["...",{"stat":"p90","label":"p90"}]]}},
+          {"type":"metric","x":0,"y":6,"width":12,"height":6,"properties":{"title":"Errores","region":"${AWS::Region}","stat":"Sum","period":300,
+            "metrics":[["AWS/Lambda","Errors","FunctionName","${ApiFunction}"],["AWS/ApiGateway","5xx","ApiId","${Api}"],["AWS/ApiGateway","4xx","ApiId","${Api}"]]}},
+          {"type":"metric","x":12,"y":6,"width":12,"height":6,"properties":{"title":"Cache DynamoDB (lecturas y escrituras)","region":"${AWS::Region}","stat":"Sum","period":300,
+            "metrics":[["AWS/DynamoDB","ConsumedReadCapacityUnits","TableName","${CacheTable}"],["AWS/DynamoDB","ConsumedWriteCapacityUnits","TableName","${CacheTable}"]]}}
+        ]}
+
 Outputs:
   ApiUrl:
     Description: URL base de la API (pasala al frontend)
     Value: !Sub "https://${Api}.execute-api.${AWS::Region}.amazonaws.com"
   CacheTableName:
     Value: !Ref CacheTable
+  PipelineArn:
+    Description: Maquina de estados que corre el ETL
+    Value: !Ref EtlPipeline
+  PanelUrl:
+    Description: Panel de CloudWatch
+    Value: !Sub "https://${AWS::Region}.console.aws.amazon.com/cloudwatch/home?region=${AWS::Region}#dashboards/dashboard/ubikt"
