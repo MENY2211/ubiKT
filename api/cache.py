@@ -7,7 +7,7 @@ import time
 import boto3
 
 TABLA = os.environ.get("DYNAMO_TABLE", "")
-VERSION = "v1"          # cambiala si cambias el formato de la respuesta
+VERSION = "v2"          # cambiala si cambias el formato de la respuesta
 DIAS = 7
 
 _tabla = None

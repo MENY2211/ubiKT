@@ -61,3 +61,10 @@ def test_punto_en_poligono_con_hueco():
     assert not zona.dentro(5, 5, CUADRO)      # dentro del hueco
     assert not zona.dentro(11, 1, CUADRO)
     assert zona.caja(CUADRO) == (0, 0, 10, 10)
+
+
+def test_fraccion_dentro():
+    lejos = [[[[0, 0], [0.001, 0], [0.001, 0.001], [0, 0.001], [0, 0]]]]
+    cubre = [[[[-1, -1], [1, -1], [1, 1], [-1, 1], [-1, -1]]]]
+    assert zona.fraccion_dentro(0.5, 0.5, lejos) == 0
+    assert zona.fraccion_dentro(0, 0, cubre) == 1

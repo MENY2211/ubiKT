@@ -1,9 +1,14 @@
 """Zona caminable: area a la que se llega caminando N minutos desde un punto
 (Amazon Location Service, isocronas) y competidores dentro de esa area."""
 
+import math
+
 import boto3
 
 import analisis
+
+# Hexagono H3 de resolucion 8: radio aproximado de 0.53 km.
+RADIO_HEX_KM = 0.53
 
 _rutas = None
 
@@ -58,6 +63,22 @@ def caja(poligonos: list):
     return min(xs), min(ys), max(xs), max(ys)
 
 
+def fraccion_dentro(lat: float, lng: float, poligonos: list, n: int = 9) -> float:
+    """Parte aproximada de un hexagono (centrado en lat, lng) que queda dentro de la zona:
+    se revisa una cuadricula de puntos dentro de su circulo."""
+    r_lat = RADIO_HEX_KM / 111.0
+    r_lng = r_lat / math.cos(math.radians(lat))
+    total = dentro_n = 0
+    for i in range(n):
+        for j in range(n):
+            dx, dy = (2 * i / (n - 1) - 1), (2 * j / (n - 1) - 1)
+            if dx * dx + dy * dy <= 1:
+                total += 1
+                if dentro(lng + dx * r_lng, lat + dy * r_lat, poligonos):
+                    dentro_n += 1
+    return dentro_n / total if total else 0.0
+
+
 def analizar_zona(lat: float, lng: float, codigo: str, minutos: int) -> dict:
     codigo = analisis.validar_codigo(codigo)
     poligonos = isocrona(lat, lng, minutos)
@@ -71,16 +92,16 @@ def analizar_zona(lat: float, lng: float, codigo: str, minutos: int) -> dict:
                           AND lat BETWEEN {y0:.6f} AND {y1:.6f}
                           AND lng BETWEEN {x0:.6f} AND {x1:.6f}""",
         "poblacion": f"""SELECT lat, lng, pob_2025 FROM hex_poblacion
-                         WHERE lat BETWEEN {y0 - 0.005:.6f} AND {y1 + 0.005:.6f}
-                           AND lng BETWEEN {x0 - 0.005:.6f} AND {x1 + 0.005:.6f}""",
+                         WHERE lat BETWEEN {y0 - 0.006:.6f} AND {y1 + 0.006:.6f}
+                           AND lng BETWEEN {x0 - 0.006:.6f} AND {x1 + 0.006:.6f}""",
     })
     competidores = [
         {"nombre": n["nombre"], "colonia": n["colonia"], "lat": float(n["lat"]), "lng": float(n["lng"])}
         for n in datos["negocios"] if dentro(float(n["lng"]), float(n["lat"]), poligonos)
     ]
-    # Aproximada: suma de los hexagonos cuyo centro cae dentro de la zona caminable
-    poblacion = sum(float(h["pob_2025"]) for h in datos["poblacion"]
-                    if dentro(float(h["lng"]), float(h["lat"]), poligonos))
+    # Aproximada: cada hexagono aporta su poblacion por la parte de su area dentro de la zona
+    poblacion = sum(float(h["pob_2025"]) * fraccion_dentro(float(h["lat"]), float(h["lng"]), poligonos)
+                    for h in datos["poblacion"])
 
     return {
         "poligono": {"type": "Feature", "properties": {"minutos": minutos, "modo": "caminando"},
