@@ -5,7 +5,10 @@ export default function Leyenda() {
     <div className="leyenda">
       <div className="barra" style={{ background: GRADIENTE }} />
       <div className="escala"><span>Saturado</span><span>Más oportunidad</span></div>
-      <span className="competidor"><i /> Competidor</span>
+      <div className="simbolos">
+        <span className="competidor"><i /> Competidor</span>
+        <span className="desierto-ley"><i /> Desierto comercial</span>
+      </div>
     </div>
   );
 }

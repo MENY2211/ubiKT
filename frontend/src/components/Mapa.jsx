@@ -6,7 +6,7 @@ import { MapboxOverlay } from "@deck.gl/mapbox";
 import { H3HexagonLayer } from "@deck.gl/geo-layers";
 import { GeoJsonLayer, ScatterplotLayer } from "@deck.gl/layers";
 import { cellToLatLng } from "h3-js";
-import { colorPuntuacion, fmt } from "../utils";
+import { colorPuntuacion, fmt, COLOR_DESIERTO } from "../utils";
 
 maplibregl.setWorkerUrl(workerUrl);
 
@@ -50,8 +50,9 @@ export default function Mapa({ datos, zona, seleccion, onHexagono }) {
         getHexagon: (d) => d.h3,
         extruded: false,
         getFillColor: (d) => colorPuntuacion(d.puntuacion),
-        getLineColor: (d) => (d.h3 === seleccion?.h3 ? [17, 24, 39, 255] : [255, 255, 255, 200]),
-        getLineWidth: (d) => (d.h3 === seleccion?.h3 ? 3 : 1),
+        getLineColor: (d) => (d.h3 === seleccion?.h3 ? [17, 24, 39, 255]
+          : d.desierto ? COLOR_DESIERTO : [255, 255, 255, 200]),
+        getLineWidth: (d) => (d.h3 === seleccion?.h3 ? 3 : d.desierto ? 2.5 : 1),
         lineWidthUnits: "pixels",
         pickable: true,
         updateTriggers: { getLineColor: seleccion?.h3, getLineWidth: seleccion?.h3 },
@@ -75,16 +76,30 @@ export default function Mapa({ datos, zona, seleccion, onHexagono }) {
         getLineColor: [37, 99, 235, 255],
         lineWidthMinPixels: 2,
       }));
+      // Competidores dentro de la zona caminable: resaltados con un aro azul
+      layers.push(new ScatterplotLayer({
+        id: "competidores-zona",
+        data: zona.competidores || [],
+        getPosition: (d) => [d.lng, d.lat],
+        getRadius: 30,
+        radiusMinPixels: 6,
+        stroked: true,
+        getFillColor: [31, 41, 55, 255],
+        getLineColor: [37, 99, 235, 255],
+        lineWidthMinPixels: 2,
+        pickable: true,
+      }));
     }
     capas.current.setProps({
       layers,
       getTooltip: ({ object, layer }) => {
         if (!object) return null;
-        if (layer.id === "competidores") return `${object.nombre}\n${object.colonia || ""}`;
+        if (layer.id.startsWith("competidores")) return `${object.nombre}\n${object.colonia || ""}`;
         if (layer.id === "hexagonos")
           return `${fmt(object.poblacion)} habitantes\n${object.competidores} competidores\n` +
                  `Marginación: ${object.marginacion || "sin dato"}\n` +
-                 `Oportunidad: ${Math.round(object.puntuacion * 100)} / 100`;
+                 `Oportunidad: ${Math.round(object.puntuacion * 100)} / 100` +
+                 (object.desierto ? "\nDesierto comercial: mucha gente y ningún competidor" : "");
         return null;
       },
     });

@@ -68,3 +68,20 @@ def test_fraccion_dentro():
     cubre = [[[[-1, -1], [1, -1], [1, 1], [-1, 1], [-1, -1]]]]
     assert zona.fraccion_dentro(0.5, 0.5, lejos) == 0
     assert zona.fraccion_dentro(0, 0, cubre) == 1
+
+
+def test_desierto_comercial():
+    hexes = analisis.puntuar([
+        fila("poblada_sin", 5000, 0),     # desierto: mucha gente, ningun competidor
+        fila("poblada_con", 5000, 3),     # tiene competencia
+        fila("vacia_sin", 100, 0),        # sin competencia pero casi sin gente
+        fila("media", 2000, 1),
+    ])
+    desiertos = {h["h3"] for h in hexes if h["desierto"]}
+    assert desiertos == {"poblada_sin"}
+
+
+def test_mediana():
+    assert analisis.mediana([3, 1, 2]) == 2
+    assert analisis.mediana([1, 2, 3, 4]) == 2.5
+    assert analisis.mediana([]) == 0

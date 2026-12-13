@@ -83,17 +83,23 @@ def oportunidad(texto: str, codigo: str) -> dict:
         for z, t in zip(top5, textos or [asistente.explicar_con_plantilla(z) for z in top5]):
             z["explicacion"] = t
 
+        desiertos = sorted((h for h in hexagonos if h["desierto"]),
+                           key=lambda h: h["poblacion"], reverse=True)
         resultado = {
             "ciudad": CIUDAD,
             "hexagonos": [{k: h[k] for k in ("h3", "poblacion", "competidores", "marginacion",
-                                              "puntuacion")} for h in hexagonos],
+                                              "puntuacion", "desierto")} for h in hexagonos],
+            "desiertos": [{k: h[k] for k in ("h3", "lat", "lng", "poblacion", "marginacion")}
+                          for h in desiertos],
             "top5": top5,
             "competidores": [{"nombre": c["nombre"], "colonia": c["colonia"],
                               "lat": float(c["lat"]), "lng": float(c["lng"]), "h3": c["h3"]}
                              for c in datos["competidores"]],
             "resumen": {"total_competidores": len(datos["competidores"]),
                         "poblacion_total": sum(h["poblacion"] for h in hexagonos),
-                        "zonas": len(hexagonos)},
+                        "zonas": len(hexagonos),
+                        "desiertos": len(desiertos),
+                        "poblacion_desiertos": sum(h["poblacion"] for h in desiertos)},
             "fuente_explicacion": fuente,
         }
         cache.guardar(f"resultado#{cod}", resultado)

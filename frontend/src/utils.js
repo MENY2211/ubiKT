@@ -10,3 +10,6 @@ export function colorPuntuacion(p, alfa = 170) {
 }
 
 export const GRADIENTE = `linear-gradient(90deg, rgb(${BAJO.join(",")}), rgb(${ALTO.join(",")}))`;
+
+// Contorno de las zonas "desierto comercial" (ambar)
+export const COLOR_DESIERTO = [217, 119, 6, 255];

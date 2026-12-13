@@ -50,7 +50,7 @@ Resources:
         ThrottlingBurstLimit: 20
         ThrottlingRateLimit: 10
       CorsConfiguration:
-        AllowOrigins: ["*"]
+        AllowOrigins: ["https://ubikt.amplify.app", "http://localhost:5173"]
         AllowMethods: [GET, OPTIONS]
         AllowHeaders: ["*"]
 

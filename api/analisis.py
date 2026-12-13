@@ -10,6 +10,9 @@ La puntuacion de cada hexagono (~0.7 km2) es:
   indice de marginacion urbana 2020 de CONAPO. Sin dato, vale 1.0.
 
 Despues se normaliza de 0 a 1 dividiendo entre el maximo de la ciudad.
+
+Desierto comercial: zona sin ningun negocio del giro y con al menos tantos habitantes
+como la zona mediana de la ciudad. Es decir, demanda probable sin oferta.
 """
 
 import os
@@ -123,6 +126,14 @@ def ajuste_socioeconomico(im):
     return 0.8 + 0.4 * x
 
 
+def mediana(valores: list) -> float:
+    v = sorted(valores)
+    if not v:
+        return 0
+    m = len(v) // 2
+    return v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2
+
+
 def puntuar(filas: list) -> list:
     """Convierte las filas de Athena en hexagonos ordenados por oportunidad (mayor primero)."""
     hexes = []
@@ -140,7 +151,9 @@ def puntuar(filas: list) -> list:
             "_bruta": pob / (comp + 1) * ajuste_socioeconomico(im),
         })
     maximo = max((h["_bruta"] for h in hexes), default=0) or 1
+    umbral = mediana([h["poblacion"] for h in hexes])
     for h in hexes:
         h["puntuacion"] = round(h.pop("_bruta") / maximo, 3)
+        h["desierto"] = h["competidores"] == 0 and h["poblacion"] > 0 and h["poblacion"] >= umbral
     hexes.sort(key=lambda h: h["puntuacion"], reverse=True)
     return hexes

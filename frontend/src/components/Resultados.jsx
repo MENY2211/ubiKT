@@ -1,8 +1,8 @@
-import { Store, Users, Map as MapaIcono, ChevronRight, CornerDownRight } from "lucide-react";
+import { Store, Users, Map as MapaIcono, ChevronRight, CornerDownRight, Sparkles } from "lucide-react";
 import { fmt } from "../utils";
 
 export default function Resultados({ datos, seleccion, onBuscar, onElegir }) {
-  const { giro, resumen, alternativas, top5 } = datos;
+  const { giro, resumen, alternativas, top5, desiertos = [] } = datos;
   return (
     <section className="resultados">
       <h2>{giro.nombre_act}</h2>
@@ -21,6 +21,30 @@ export default function Resultados({ datos, seleccion, onBuscar, onElegir }) {
           ))}
         </div>
       )}
+
+      <div className="desiertos">
+        <h3><Sparkles size={14} aria-hidden="true" /> Desiertos comerciales</h3>
+        {desiertos.length > 0 ? (
+          <>
+            <p>
+              <strong>{desiertos.length} {desiertos.length === 1 ? "zona" : "zonas"}</strong> con
+              {" "}<strong>{fmt(resumen.poblacion_desiertos)} habitantes</strong> no tienen ningún negocio de
+              este giro. Están marcadas con borde ámbar en el mapa.
+            </p>
+            <div className="desiertos-lista">
+              {desiertos.slice(0, 6).map((d) => (
+                <button key={d.h3} className={"chip-desierto" + (seleccion?.h3 === d.h3 ? " activa" : "")}
+                        onClick={() => onElegir(d.h3)}>
+                  <Users size={13} aria-hidden="true" /> {fmt(d.poblacion)}
+                </button>
+              ))}
+              {desiertos.length > 6 && <span className="mas">+{desiertos.length - 6} más</span>}
+            </div>
+          </>
+        ) : (
+          <p>No hay zonas pobladas sin este giro: la ciudad ya está bien cubierta.</p>
+        )}
+      </div>
 
       <h3>Las 5 mejores zonas</h3>
       <ol className="top">
