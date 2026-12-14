@@ -5,7 +5,7 @@
 UbiKT es una aplicación web que le dice a un emprendedor en qué zonas de Villahermosa, Tabasco, conviene abrir un negocio de un giro concreto: donde vive mucha gente y hay poca competencia. Escribes "papelería", "cafetería" o "gimnasio" y obtienes un mapa de calor de la ciudad, los desiertos comerciales del giro, las cinco mejores zonas explicadas en español y la lista de competidores a los que llegan tus clientes caminando.
 
 - **Demo:** https://ubikt.amplify.app/
-- **Video:** _(enlace pendiente)_
+- **Video:** https://drive.google.com/file/d/18QQxuzYwppn1wHsxk2uEHzzmfNKj96i9/view?usp=sharing
 - **Reto:** Inteligencia de Datos · Hackathon AWS desde Cero (Código Facilito × AWS), diciembre 2026
 
 ## El problema
@@ -14,7 +14,7 @@ Elegir mal la ubicación es una de las causas más comunes de cierre de negocios
 
 ## La solución
 
-UbiKT cruza cuatro fuentes públicas y responde una sola pregunta de negocio: **¿dónde abro?**
+UbiKT cruza cinco fuentes públicas y responde una sola pregunta de negocio: **¿dónde abro?**
 
 1. El usuario escribe su giro en lenguaje natural.
 2. UbiKT lo traduce al código de actividad económica del INEGI (SCIAN).
@@ -63,7 +63,7 @@ flowchart LR
         APIG --> L["AWS Lambda"]
         L <--> DDB["Amazon DynamoDB<br/>caché"]
         L --> ATH["Amazon Athena"]
-        L --> BR["Amazon Bedrock<br/>giro y explicaciones"]
+        L -.-> BR["Amazon Bedrock<br/>integrado, pendiente de cuota"]
         L --> LOC["Amazon Location Service<br/>isócronas a pie"]
     end
 
@@ -88,7 +88,7 @@ Toda la infraestructura del backend se define como código en `template.yaml` (A
 | **Amazon API Gateway** | API HTTP pública con CORS y límite de 10 solicitudes por segundo |
 | **Amazon DynamoDB** | Caché de resultados por giro y zona: la primera consulta tarda segundos y las siguientes son instantáneas |
 | **Amazon Location Service** | Isócronas: área real a la que se llega caminando N minutos |
-| **Amazon Bedrock** | Elige el giro SCIAN entre los candidatos y redacta las recomendaciones. Si no está disponible, la app usa un respaldo de palabras clave y plantillas y sigue funcionando |
+| **Amazon Bedrock** | Integrado en la API para elegir el giro SCIAN y redactar las recomendaciones. Nuestra cuenta nueva aún espera la aprobación de cuota de AWS, así que en producción responde el motor de respaldo (sinónimos y plantillas) y la app nunca se cae. Se activa con un solo despliegue, sin cambiar código |
 | **Amazon CloudWatch** | Panel con consultas, tiempos de respuesta, errores y uso del caché |
 | **AWS CloudFormation (SAM)** | Infraestructura como código |
 | **AWS IAM** | Un rol con permisos mínimos para cada componente |
@@ -129,7 +129,7 @@ ubiKT/
 ├── frontend/              # React + Vite + MapLibre + deck.gl
 ├── template.yaml          # Infraestructura (AWS SAM)
 ├── amplify.yml            # Configuración de Amplify Hosting
-├── docs/                  # Guía del frontend y fuentes
+├── docs/                  # Guía del frontend y guion del video
 └── .kiro/                 # Specs y steering usados con Kiro
 ```
 
@@ -183,7 +183,6 @@ Para activar la IA: `sam deploy --parameter-overrides BucketDatos=<tu-bucket> Be
 |---|---|---|
 | **perezancerof** | [MENY2211](https://github.com/MENY2211) | Datos, ETL, backend e infraestructura en AWS |
 | **angelaledev** | [AngelAleDev17](https://github.com/AngelAleDev17) | Frontend, diseño de la interfaz y video |
-
 
 Desarrollado con [Kiro](https://kiro.dev) durante el Hackathon AWS desde Cero de Código Facilito, del 11 al 14 de diciembre de 2026.
 
